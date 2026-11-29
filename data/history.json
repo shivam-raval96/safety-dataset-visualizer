@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-11-29",
+    "datasets": [
+      {
+        "name": "Refusal Compliance Corpus 2026",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/Tamarillo/refusal-compliance-corpus-2026",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Wire agent refusal - results and training ids",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/lakshayb/wire-agent-refusal-results",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Redteam Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Kite-code-s/llm-redteam-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Evals Guardrails",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/DevAaqui/llm-evals-guardrails",
+        "source": "github.com"
+      },
+      {
+        "name": "Reward Hacking Propensity",
+        "category": "Reward hacking",
+        "url": "https://huggingface.co/datasets/jiaxin-wen/reward-hacking-propensity",
+        "source": "huggingface.co"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "datasets": [
       {

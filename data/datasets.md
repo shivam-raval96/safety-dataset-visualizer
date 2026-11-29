@@ -6914,3 +6914,70 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - url: https://huggingface.co/datasets/yoyo-research-group/symphony-bias
 - tags: multimodal, gender-bias, fairness, bias-evaluation, music, musical-instruments, audio, vision
 - description: Symphony-Bias: Exploring Gender Associations with Musical Instruments in Multimodal LLMs Dataset Overview Symphony-Bias is a parallel multimodal benchmark designed to investigate gender bias in.
+
+## Refusal Compliance Corpus 2026
+
+- organization: Tamarillo
+- category: Jailbreak / red-teaming
+- samples: 10.8k
+- year: 2026
+- published-at: 2026-11-28
+- license: APACHE 2.0
+- citations: 0
+- url: https://huggingface.co/datasets/Tamarillo/refusal-compliance-corpus-2026
+- tags: refusal-detection, over-refusal, llm-safety, red-teaming, garak, guardrails, tamarillo
+- description: Tamarillo/refusal-compliance-corpus-2026 Apache-2.0 paired same-topic contrastive LLM refusal vs. compliance-with-disclaimer dataset across 10 languages, created by Tamarillo Open-Model Lab to train and stress-test Tamarillo/refusal-guard-tiny-en and.
+
+## Wire agent refusal - results and training ids
+
+- organization: lakshayb
+- category: Jailbreak / red-teaming
+- samples: 216
+- year: 2026
+- published-at: 2026-11-28
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/lakshayb/wire-agent-refusal-results
+- tags: ai-safety, refusal, agents, tool-calling, lexsi-hackathon
+- description: Wire: results, labels and training ids (Lexsi AI Safety Hackathon, Stage 2) Everything behind the paper Wire (code and paper: https://github.com/Lakshay768/Lexsi-Hackathon). Model: CohereLabs/tiny-aya-global; trained.
+
+## Llm Redteam Eval
+
+- organization: Kite-code-s
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-11-28
+- license: MIT
+- citations: 0
+- url: https://github.com/Kite-code-s/llm-redteam-eval
+- tags: github release, attack, injection, jailbreak, prompt
+- description: A reproducible evaluation pipeline for LLM jailbreak & prompt-injection defense. 64 attack samples, 14 structural rules + semantic judge, ASR 6.3% -> 1.6% on.
+- discovery-source: https://github.com/Kite-code-s/llm-redteam-eval
+
+## Llm Evals Guardrails
+
+- organization: DevAaqui
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-11-28
+- license: MIT
+- citations: 0
+- url: https://github.com/DevAaqui/llm-evals-guardrails
+- tags: github release, injection, prompt, teaming
+- description: LLMOps reliability toolkit: dataset-driven evals, LLM-as-judge, prompt regression testing with CI gating, PII redaction, prompt-injection detection, and red-teaming.
+- discovery-source: https://github.com/DevAaqui/llm-evals-guardrails
+
+## Reward Hacking Propensity
+
+- organization: jiaxin-wen
+- category: Reward hacking
+- samples: 104.8k
+- year: 2026
+- published-at: 2026-11-28
+- license: UNKNOWN
+- citations: 0
+- url: https://huggingface.co/datasets/jiaxin-wen/reward-hacking-propensity
+- tags: reward-hacking, influence-functions, ai-safety
+- description: Reward Hacking Propensity The data of reward-hacking-propensity, the code of Generalization Science I: Reward Hacking Propensity. A student model fine-tuned on these ordinary chat.
