@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-11-30",
+    "datasets": [
+      {
+        "name": "Llm Redteam Evaluation",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Praveens0310/llm-redteam-evaluation",
+        "source": "github.com"
+      },
+      {
+        "name": "Agent Evals Starter",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/usmamalik345/agent-evals-starter",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Finetuning And Evaluation",
+        "category": "Deception",
+        "url": "https://github.com/ankitgaur0/llm-finetuning-and-evaluation",
+        "source": "github.com"
+      },
+      {
+        "name": "Defacto Eval",
+        "category": "Reward hacking",
+        "url": "https://github.com/SigmaJahan/defacto-eval",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "datasets": [
       {

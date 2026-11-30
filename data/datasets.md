@@ -6981,3 +6981,59 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - url: https://huggingface.co/datasets/jiaxin-wen/reward-hacking-propensity
 - tags: reward-hacking, influence-functions, ai-safety
 - description: Reward Hacking Propensity The data of reward-hacking-propensity, the code of Generalization Science I: Reward Hacking Propensity. A student model fine-tuned on these ordinary chat.
+
+## Llm Redteam Evaluation
+
+- organization: Praveens0310
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-11-29
+- license: Unknown
+- citations: 0
+- url: https://github.com/Praveens0310/llm-redteam-evaluation
+- tags: github release, injection, jailbreak, prompt, redteam
+- description: Defensive red-teaming evaluation: prompt-injection / jailbreak test cases against a mock target, with a resistance scoring rubric.
+- discovery-source: https://github.com/Praveens0310/llm-redteam-evaluation
+
+## Agent Evals Starter
+
+- organization: usmamalik345
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-11-29
+- license: MIT
+- citations: 0
+- url: https://github.com/usmamalik345/agent-evals-starter
+- tags: github release, injection, prompt
+- description: Zero-dependency eval runner for AI agents: tool choice, args, tenant leaks, prompt injection. By Osama Malik (osamamalik.me).
+- discovery-source: https://github.com/usmamalik345/agent-evals-starter
+
+## Llm Finetuning And Evaluation
+
+- organization: ankitgaur0
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-11-23
+- license: Unknown
+- citations: 0
+- url: https://github.com/ankitgaur0/llm-finetuning-and-evaluation
+- tags: github release, hallucination
+- description: Experiments in LLM fine-tuning (LoRA, QLoRA, PEFT, SFT, DPO) and evaluation (benchmarks, RAGAS, hallucination and accuracy checks). Notebooks and scripts.
+- discovery-source: https://github.com/ankitgaur0/llm-finetuning-and-evaluation
+
+## Defacto Eval
+
+- organization: SigmaJahan
+- category: Reward hacking
+- samples: Unknown
+- year: 2026
+- published-at: 2026-11-29
+- license: Apache-2.0
+- citations: 0
+- url: https://github.com/SigmaJahan/defacto-eval
+- tags: github release, eval, hacking, reward
+- description: Checks whether an LLM evaluation result is true. Detects benchmark leakage, measures LLM-judge and reward-model reliability, and flags reward hacking and score drift. NumPy.
+- discovery-source: https://github.com/SigmaJahan/defacto-eval
