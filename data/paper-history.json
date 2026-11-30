@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-11-30",
+    "papers": [
+      {
+        "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Jeremy Canale",
+        "url": "https://arxiv.org/abs/2611.33470"
+      },
+      {
+        "title": "Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Keyu He et al.",
+        "url": "https://arxiv.org/abs/2611.31821"
+      },
+      {
+        "title": "How and why metagaming might increase throughout RL",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Igor Ivanov",
+        "url": "https://www.lesswrong.com/posts/MwEhKTtQx9D3zF6zf/how-and-why-metagaming-might-increase-throughout-rl"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "papers": [
       {

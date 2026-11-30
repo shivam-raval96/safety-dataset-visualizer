@@ -7212,5 +7212,41 @@
     "url": "https://www.lesswrong.com/posts/RFTWNPhm8jmnmaF5t/astra-6-2-s-brain-gets-smart-but-its-head-gets-dumb",
     "confidence": "Broad",
     "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Jeremy Canale",
+    "year": 2026,
+    "publishedAt": "2026-11-24",
+    "summary": "We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fusion, and large language model (LLM) triage agents perform under strict human-analyst.",
+    "url": "https://arxiv.org/abs/2611.33470",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Keyu He et al.",
+    "year": 2026,
+    "publishedAt": "2026-11-24",
+    "summary": "The training of socially intelligent language models often relies on large language model (LLM) judges, which are expensive, noisy, and vulnerable to reward.",
+    "url": "https://arxiv.org/abs/2611.31821",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "How and why metagaming might increase throughout RL",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Igor Ivanov",
+    "year": 2026,
+    "publishedAt": "2026-11-29",
+    "summary": "Why it's important to understand how metagaming is amplified during RL Metagaming is a capability of LLMs that encompasses eval awareness, reasoning about its grader during RL, or oversight in general, tends to rise during RL( OpenAI ), but there is little.",
+    "url": "https://www.lesswrong.com/posts/MwEhKTtQx9D3zF6zf/how-and-why-metagaming-might-increase-throughout-rl",
+    "confidence": "Broad",
+    "matchedBy": "alignment faking"
   }
 ]
