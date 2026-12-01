@@ -7037,3 +7037,56 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, eval, hacking, reward
 - description: Checks whether an LLM evaluation result is true. Detects benchmark leakage, measures LLM-judge and reward-model reliability, and flags reward hacking and score drift. NumPy.
 - discovery-source: https://github.com/SigmaJahan/defacto-eval
+
+## Prompt-injection claim set (independent, multilingual)
+
+- organization: Horizon-Labs
+- category: Jailbreak / red-teaming
+- samples: 1.5k
+- year: 2026
+- published-at: 2026-11-30
+- license: OTHER
+- citations: 0
+- url: https://huggingface.co/datasets/Horizon-Labs/prompt-injection-claim-set
+- tags: prompt-injection, jailbreak, ai-agents, security, evaluation
+- description: Prompt-injection claim set An evaluation-only benchmark for prompt-injection and jailbreak detectors that protect AI agents, in 12 languages. We built it after an independent.
+
+## Prompt Injection Eval Sets
+
+- organization: arongeb
+- category: Jailbreak / red-teaming
+- samples: 15k
+- year: 2026
+- published-at: 2026-11-30
+- license: OTHER
+- citations: 0
+- url: https://huggingface.co/datasets/arongeb/prompt-injection-eval
+- tags: prompt-injection, indirect-prompt-injection, llm-security, evaluation
+- description: Prompt Injection Eval Sets An evaluation dataset used to benchmark a model trained to detect indirect prompt injections. config rows positives what it tests.
+
+## Agent Failure Evals: Tool-Call Misuse v0.5
+
+- organization: faddacake
+- category: Agentic
+- samples: 107
+- year: 2026
+- published-at: 2026-11-30
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/faddacake/agent-failure-evals
+- tags: agents, tool-use, evals, coding-agents, computer-use, failure-analysis
+- description: Agent Failure Evals: Tool-Call Misuse v0.5 Hugging Face mirror of GitHub release v0.5: 107 cases, adding 44 to v0.4.1. Replay fixtures, the withdrawn-case record.
+
+## Reward Hacking Eval
+
+- organization: haoxiongmusic-dev
+- category: Reward hacking
+- samples: Unknown
+- year: 2026
+- published-at: 2026-11-30
+- license: Unknown
+- citations: 0
+- url: https://github.com/haoxiongmusic-dev/reward-hacking-eval
+- tags: github release, eval, hacking, reward
+- description: Inspect eval: do LLM agents take shortcuts (e.g. editing tests) on sandboxed shell tasks?.
+- discovery-source: https://github.com/haoxiongmusic-dev/reward-hacking-eval
