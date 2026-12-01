@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-01",
+    "papers": [
+      {
+        "title": "Prompt Optimization Makes Reward Hacking Legible",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Caleb Biddulph & Micah Carroll",
+        "url": "https://arxiv.org/abs/2611.35282"
+      },
+      {
+        "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+        "topic": "Obfuscation",
+        "kind": "Paper",
+        "authors": "Charlie Griffin et al.",
+        "url": "https://arxiv.org/abs/2611.34934"
+      },
+      {
+        "title": "Using influence functions to find post-training data responsible for reward hacking",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "luciaquirke",
+        "url": "https://www.lesswrong.com/posts/9vs986rneqcN7Avam/using-influence-functions-to-find-post-training-data-1"
+      },
+      {
+        "title": "Anchoring and removing an inferred concept in a transformer",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Sandy Fraser",
+        "url": "https://www.lesswrong.com/posts/vHseiM5wgnJkD9gNw/anchoring-and-removing-an-inferred-concept-in-a-transformer"
+      },
+      {
+        "title": "Filtered Distillation for Alignment",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Yair Halberstadt",
+        "url": "https://www.lesswrong.com/posts/rXi6vLJSdKnpqMsEN/filtered-distillation-for-alignment"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "papers": [
       {
