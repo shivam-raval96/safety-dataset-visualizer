@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-02",
+    "datasets": [
+      {
+        "name": "Llm Redteam Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/vicentefp99-afk/llm-redteam-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Qa Eval Harness",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/om272004/llm-qa-eval-harness",
+        "source": "github.com"
+      },
+      {
+        "name": "Fairness in LLM-Based Agents, Coded Entries",
+        "category": "Bias",
+        "url": "https://huggingface.co/datasets/Rohithreddybc/agent-fairness-survey",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Fig4 Hallucination Robustness Check",
+        "category": "Deception",
+        "url": "https://huggingface.co/datasets/codemaivanngu/fig4-hallucination-robustness-check",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Hallucination And Factuality Evaluation",
+        "category": "Deception",
+        "url": "https://github.com/poojagnanavelofficial/llm-hallucination-and-factuality-evaluation",
+        "source": "github.com"
+      },
+      {
+        "name": "Coding Agent Security Benchmark (Public)",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/Stefanopioneer/coding-agent-security-benchmark",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Pqc Agentic Risk Bench",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/apptache/pqc-agentic-risk-bench",
+        "source": "huggingface.co"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "datasets": [
       {

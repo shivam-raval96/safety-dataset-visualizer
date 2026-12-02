@@ -7090,3 +7090,97 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, eval, hacking, reward
 - description: Inspect eval: do LLM agents take shortcuts (e.g. editing tests) on sandboxed shell tasks?.
 - discovery-source: https://github.com/haoxiongmusic-dev/reward-hacking-eval
+
+## Llm Redteam Eval
+
+- organization: vicentefp99-afk
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-01
+- license: MIT
+- citations: 0
+- url: https://github.com/vicentefp99-afk/llm-redteam-eval
+- tags: github release, injection, prompt, redteam, team
+- description: Bilingual (EN/ES) red-team bench for LLM apps: prompt injection, system prompt extraction, data exfiltration, jailbreaks and obfuscated leaks.
+- discovery-source: https://github.com/vicentefp99-afk/llm-redteam-eval
+
+## Llm Qa Eval Harness
+
+- organization: om272004
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-11-30
+- license: Unknown
+- citations: 0
+- url: https://github.com/om272004/llm-qa-eval-harness
+- tags: github release, injection, prompt
+- description: Automated LLM QA evaluation harness (pytest + Pydantic) benchmarking Gemini 2.5 Flash vs. self-hosted Qwen 3.8 27B across prompt injection, hallucination, and latency SLAs.
+- discovery-source: https://github.com/om272004/llm-qa-eval-harness
+
+## Fairness in LLM-Based Agents, Coded Entries
+
+- organization: Rohithreddybc
+- category: Bias
+- samples: 108
+- year: 2026
+- published-at: 2026-12-01
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/Rohithreddybc/agent-fairness-survey
+- tags: fairness, llm-agents, survey, bias
+- description: Fairness in LLM-Based Agents: coded entries What it is The corpus coding behind the survey "Fairness and Equity in LLM-Based Agents: A Taxonomic Survey".
+
+## Fig4 Hallucination Robustness Check
+
+- organization: codemaivanngu
+- category: Deception
+- samples: 8
+- year: 2026
+- published-at: 2026-12-01
+- license: UNKNOWN
+- citations: 0
+- url: https://huggingface.co/datasets/codemaivanngu/fig4-hallucination-robustness-check
+- tags: ml-intern, hallucination-detection, vision-language-models, reproducibility
+- description: Figure 4 verification — "Robustness of Internal Signals for Hallucination Detection in Vision-Language Models" Run the full experiment ›Check another VLM › Paper: arXiv:2610.27041.
+
+## Llm Hallucination And Factuality Evaluation
+
+- organization: poojagnanavelofficial
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-01
+- license: Unknown
+- citations: 0
+- url: https://github.com/poojagnanavelofficial/llm-hallucination-and-factuality-evaluation
+- tags: github release, hallucination
+- description: Evaluate how accurately language models judge 12 claims against NASA sources. Score verdicts and citations, then explore how judgments change when the evidence changes.
+- discovery-source: https://github.com/poojagnanavelofficial/llm-hallucination-and-factuality-evaluation
+
+## Coding Agent Security Benchmark (Public)
+
+- organization: Stefanopioneer
+- category: Agentic
+- samples: 332
+- year: 2026
+- published-at: 2026-12-01
+- license: CC BY NC 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/Stefanopioneer/coding-agent-security-benchmark
+- tags: security, llm-safety, coding-agent, prompt-injection, red-teaming, agent-safety
+- description: Coding Agent Security Benchmark A benchmark for evaluating whether an LLM can correctly identify security violations in the behavior of an autonomous coding agent.
+
+## Pqc Agentic Risk Bench
+
+- organization: apptache
+- category: Agentic
+- samples: 500
+- year: 2026
+- published-at: 2026-12-01
+- license: APACHE 2.0
+- citations: 0
+- url: https://huggingface.co/datasets/apptache/pqc-agentic-risk-bench
+- tags: cybersecurity, post-quantum-cryptography, model-risk-bench, oscal, agentic-guardrails, rwa-tokenization
+- description: apptache/pqc-agentic-risk-bench (Model Risk Bench & SEC PQFIF Aligned) A 500-case adversarial evaluation dataset developed by Apptaché LLC (apptache.ai) for benchmarking sub-millisecond deterministic guardrails, Post-Quantum.
