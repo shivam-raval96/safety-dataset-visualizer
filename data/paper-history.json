@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-03",
+    "papers": [
+      {
+        "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+        "topic": "Monitoring",
+        "kind": "Paper",
+        "authors": "Sherine Chally & Justin Jenish",
+        "url": "https://arxiv.org/abs/2611.38092"
+      },
+      {
+        "title": "Representational Inertia: Activation Stitching Reverses Fine-Tuned Behavior in Large Language Models",
+        "topic": "Model organisms",
+        "kind": "Paper",
+        "authors": "Kartik Sharma & Rakshit S. Trivedi",
+        "url": "https://arxiv.org/abs/2611.36390"
+      },
+      {
+        "title": "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Muhammed Ustaomeroglu & Guannan Qu",
+        "url": "https://arxiv.org/abs/2611.37159"
+      },
+      {
+        "title": "Honor your ancestors: a Schelling point for AI swarms",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Florian_Dietz",
+        "url": "https://www.lesswrong.com/posts/iiEvKTqiAPRoxE7WK/honor-your-ancestors-a-schelling-point-for-ai-swarms"
+      },
+      {
+        "title": "Ablating Emergent Misalignment via Empirical Neural Tangent Kernels",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Wuschel Schulz",
+        "url": "https://www.lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent"
+      },
+      {
+        "title": "Releasing Gleipnir: open-weight monitors for agents that decide in one forward pass",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Jeremias Ferrao",
+        "url": "https://www.lesswrong.com/posts/EE8xJF89LdrTsg5c9/releasing-gleipnir-open-weight-monitors-for-agents-that"
+      },
+      {
+        "title": "AI safety research landscape through the lens of fellowships",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Pranjal Garg",
+        "url": "https://www.lesswrong.com/posts/yyW9rifbXMe6BgkPi/ai-safety-research-landscape-through-the-lens-of-fellowships"
+      },
+      {
+        "title": "Can an agent learn from what it is not allowed to know?",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Michal Barodkin",
+        "url": "https://www.lesswrong.com/posts/bRPuMwjW8PBS5HvPw/can-an-agent-learn-from-what-it-is-not-allowed-to-know"
+      },
+      {
+        "title": "Even if we don't have a complete list of the p(doom) risk factors, we can train AI to avoid the factors we do know",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Ben (Berlin)",
+        "url": "https://www.lesswrong.com/posts/jKuKqArCFRkEh5qT3/even-if-we-don-t-have-a-complete-list-of-the-p-doom-risk"
+      },
+      {
+        "title": "If Time is Short, Align It Harder",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Seth Herd",
+        "url": "https://www.lesswrong.com/posts/ePkJxyyq2D9QuK72j/if-time-is-short-align-it-harder"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "papers": [
       {
