@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-04",
+    "papers": [
+      {
+        "title": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Edward James Young",
+        "url": "https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition-a"
+      },
+      {
+        "title": "Thought Anchors For Evaluation Awareness",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "navraj",
+        "url": "https://www.lesswrong.com/posts/KXbBpvQWKdKiDqmBh/thought-anchors-for-evaluation-awareness-1"
+      },
+      {
+        "title": "From Update-Aware Reasoning to Self-Directed LoRA Memory in Local LLMs",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "HumanLevelJen",
+        "url": "https://www.lesswrong.com/posts/oT6ztAjyhGXnGbKHT/from-update-aware-reasoning-to-self-directed-lora-memory-in"
+      },
+      {
+        "title": "Toward a science of RL dynamics",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Teun van der Weij",
+        "url": "https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"
+      },
+      {
+        "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Teun van der Weij",
+        "url": "https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"
+      },
+      {
+        "title": "Monitorability Is Trainable: Post-Training for CoT Monitorability",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Tim B Bakker",
+        "url": "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot"
+      },
+      {
+        "title": "Narrow monitoring and security carveout for compute use definitions",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Alek Westover",
+        "url": "https://www.lesswrong.com/posts/QH3hJZJ5E5r6aw7XL/narrow-monitoring-and-security-carveout-for-compute-use"
+      },
+      {
+        "title": "User awareness in grading safety research proposals",
+        "topic": "Obfuscation",
+        "kind": "LessWrong",
+        "authors": "Sarah Wang",
+        "url": "https://www.lesswrong.com/posts/Zzc4JLBpTyxvmyTv5/user-awareness-in-grading-safety-research-proposals"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "papers": [
       {

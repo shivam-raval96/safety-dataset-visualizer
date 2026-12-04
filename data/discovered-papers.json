@@ -7428,5 +7428,101 @@
     "url": "https://www.lesswrong.com/posts/ePkJxyyq2D9QuK72j/if-time-is-short-align-it-harder",
     "confidence": "Broad",
     "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Edward James Young",
+    "year": 2026,
+    "publishedAt": "2026-12-03",
+    "summary": "TL;DR: We perform Post-Training Diffing experiments to isolate a particular dataset within the Dolci training stack—precise instruction following—as likely partially causally responsible for Olmo-3.1-32B's high rates of verbalised evaluation awareness.",
+    "url": "https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition-a",
+    "confidence": "High",
+    "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "Thought Anchors For Evaluation Awareness",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "navraj",
+    "year": 2026,
+    "publishedAt": "2026-12-03",
+    "summary": "This project was carried out during the ARENA 9.0 capstone week. The codebase can be accessed here. TL;DR We used Thought Anchors (a technique introduced by Bogdan et al 2025) to find out when an LLM actually starts to believe that it is being evaluated in.",
+    "url": "https://www.lesswrong.com/posts/KXbBpvQWKdKiDqmBh/thought-anchors-for-evaluation-awareness-1",
+    "confidence": "High",
+    "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "From Update-Aware Reasoning to Self-Directed LoRA Memory in Local LLMs",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "HumanLevelJen",
+    "year": 2026,
+    "publishedAt": "2026-12-03",
+    "summary": "Why Apollo Research's GLM-5.3 Finding Led Us to Build Afterlife Apollo research recently published a discovery on.",
+    "url": "https://www.lesswrong.com/posts/oT6ztAjyhGXnGbKHT/from-update-aware-reasoning-to-self-directed-lora-memory-in",
+    "confidence": "Medium",
+    "matchedBy": "deceptive alignment"
+  },
+  {
+    "title": "Toward a science of RL dynamics",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Teun van der Weij",
+    "year": 2026,
+    "publishedAt": "2026-12-03",
+    "summary": "TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training. [2] This is the first post in a series of two. In our second post ( arXiv ), we.",
+    "url": "https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+    "confidence": "Medium",
+    "matchedBy": "deceptive alignment"
+  },
+  {
+    "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Teun van der Weij",
+    "year": 2026,
+    "publishedAt": "2026-12-03",
+    "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk are those of the Apollo Research.",
+    "url": "https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+    "confidence": "Medium",
+    "matchedBy": "deceptive alignment"
+  },
+  {
+    "title": "Monitorability Is Trainable: Post-Training for CoT Monitorability",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Tim B Bakker",
+    "year": 2026,
+    "publishedAt": "2026-12-03",
+    "summary": "Usman Anwar*, Tim Bakker*, Christos Louizos, David Krueger. Paper: arXiv:2610.29734 TL;DR We propose adding a post-training stage that targets CoT monitorability directly by rewarding CoTs that are informative -- in the mutual information (MI) sense -- about.",
+    "url": "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Narrow monitoring and security carveout for compute use definitions",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Alek Westover",
+    "year": 2026,
+    "publishedAt": "2026-12-03",
+    "summary": "Many pacing proposals involve restricting some uses of compute. For instance, “compute caps” restrict use of compute for some restricted class of activities, such as “AI capabilities research”. “Deployment lags” might restrict use of recently trained AI.",
+    "url": "https://www.lesswrong.com/posts/QH3hJZJ5E5r6aw7XL/narrow-monitoring-and-security-carveout-for-compute-use",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "User awareness in grading safety research proposals",
+    "topic": "Obfuscation",
+    "kind": "LessWrong",
+    "authors": "Sarah Wang",
+    "year": 2026,
+    "publishedAt": "2026-12-03",
+    "summary": "TLDR: Opus 5.5 scores technical AI safety proposals more harshly when told it’s talking to a famous alignment researcher than a member of the general.",
+    "url": "https://www.lesswrong.com/posts/Zzc4JLBpTyxvmyTv5/user-awareness-in-grading-safety-research-proposals",
+    "confidence": "Broad",
+    "matchedBy": "hidden reasoning"
   }
 ]
