@@ -7184,3 +7184,129 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - url: https://huggingface.co/datasets/apptache/pqc-agentic-risk-bench
 - tags: cybersecurity, post-quantum-cryptography, model-risk-bench, oscal, agentic-guardrails, rwa-tokenization
 - description: apptache/pqc-agentic-risk-bench (Model Risk Bench & SEC PQFIF Aligned) A 500-case adversarial evaluation dataset developed by Apptaché LLC (apptache.ai) for benchmarking sub-millisecond deterministic guardrails, Post-Quantum.
+
+## Thought Anchors Eval Awareness
+
+- organization: chahal-navi
+- category: Eval awareness
+- samples: Unknown
+- year: 2026
+- published-at: 2026-11-04
+- license: Unknown
+- citations: 0
+- url: https://github.com/chahal-navi/Thought-Anchors_Eval-Awareness
+- tags: lesswrong release, ai
+- description: Thought Anchors For Evaluation Awareness.
+- discovery-source: https://www.lesswrong.com/posts/KXbBpvQWKdKiDqmBh/thought-anchors-for-evaluation-awareness-1
+
+## Llm Redteam Eval Suite
+
+- organization: rtmalikian
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-02
+- license: NOASSERTION
+- citations: 0
+- url: https://github.com/rtmalikian/llm-redteam-eval-suite
+- tags: github release, redteam, teaming
+- description: Unified red-teaming / adversarial evaluation suite wrapping HarmBench, JailbreakBench, and StrongREJECT behind one CLI and one report format.
+- discovery-source: https://github.com/rtmalikian/llm-redteam-eval-suite
+
+## Trust Safety Eval Suite
+
+- organization: Riz695
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-03
+- license: MIT
+- citations: 0
+- url: https://github.com/Riz695/trust-safety-eval-suite
+- tags: github release, injection, prompt
+- description: Golden dataset + eval harness for LLM content moderation (Trust & Safety): 421 cases incl. 71 real videos, prompt injection, perception gap. Dataset on.
+- discovery-source: https://github.com/Riz695/trust-safety-eval-suite
+
+## Rag Eval Engine
+
+- organization: colliiiis
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-03
+- license: Unknown
+- citations: 0
+- url: https://github.com/colliiiis/rag-eval-engine
+- tags: github release, hallucination
+- description: Production-ready RAG engine over ClickHouse docs with Hybrid RRF retrieval, Cross-Encoder reranking, LLM-as-a-Judge hallucination audit, drift telemetry & CI/CD.
+- discovery-source: https://github.com/colliiiis/rag-eval-engine
+
+## Llm Hallucination Benchmark
+
+- organization: UtkarshSrivastava1139
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-02
+- license: Unknown
+- citations: 0
+- url: https://github.com/UtkarshSrivastava1139/llm-hallucination-benchmark
+- tags: github release, hallucination
+- description: llm-hallucination-benchmark.
+- discovery-source: https://github.com/UtkarshSrivastava1139/llm-hallucination-benchmark
+
+## Llm Evaluation Platform
+
+- organization: jesinthkal
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-02
+- license: Unknown
+- citations: 0
+- url: https://github.com/jesinthkal/llm-evaluation-platform
+- tags: github release, hallucination
+- description: AI quality engineering platform for multi-model LLM benchmarking, semantic evaluation, hallucination assessment and performance monitoring.
+- discovery-source: https://github.com/jesinthkal/llm-evaluation-platform
+
+## Llm Evaluation Toolkit
+
+- organization: orevaoghene1
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-02
+- license: MIT
+- citations: 0
+- url: https://github.com/orevaoghene1/llm-evaluation-toolkit
+- tags: github release, hallucination
+- description: PYTHON & SQL utilities for LLM evaluation, RLHF/SFT dataset prep, rubric scoring, and hallucination auditing.
+- discovery-source: https://github.com/orevaoghene1/llm-evaluation-toolkit
+
+## Rag Eval Workbench
+
+- organization: AswathyAln
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-02
+- license: Unknown
+- citations: 0
+- url: https://github.com/AswathyAln/rag-eval-workbench
+- tags: github release, hallucination
+- description: End-to-end RAG & LLM-as-a-Judge evaluation workbench with semantic retrieval, hallucination detection, and chunk-size benchmarking.
+- discovery-source: https://github.com/AswathyAln/rag-eval-workbench
+
+## Reward Hacking Benchmark
+
+- organization: NamkhangNLe
+- category: Reward hacking
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-03
+- license: Unknown
+- citations: 0
+- url: https://github.com/NamkhangNLe/reward-hacking-benchmark
+- tags: github release, hacking, reward
+- description: Diagnostic benchmark for reward hacking in multi-turn agentic RL (RLVR).
+- discovery-source: https://github.com/NamkhangNLe/reward-hacking-benchmark

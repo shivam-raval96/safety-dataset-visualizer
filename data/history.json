@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-04",
+    "datasets": [
+      {
+        "name": "Thought Anchors Eval Awareness",
+        "category": "Eval awareness",
+        "url": "https://github.com/chahal-navi/Thought-Anchors_Eval-Awareness",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Redteam Eval Suite",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/rtmalikian/llm-redteam-eval-suite",
+        "source": "github.com"
+      },
+      {
+        "name": "Trust Safety Eval Suite",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Riz695/trust-safety-eval-suite",
+        "source": "github.com"
+      },
+      {
+        "name": "Rag Eval Engine",
+        "category": "Deception",
+        "url": "https://github.com/colliiiis/rag-eval-engine",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Hallucination Benchmark",
+        "category": "Deception",
+        "url": "https://github.com/UtkarshSrivastava1139/llm-hallucination-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Evaluation Platform",
+        "category": "Deception",
+        "url": "https://github.com/jesinthkal/llm-evaluation-platform",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Evaluation Toolkit",
+        "category": "Deception",
+        "url": "https://github.com/orevaoghene1/llm-evaluation-toolkit",
+        "source": "github.com"
+      },
+      {
+        "name": "Rag Eval Workbench",
+        "category": "Deception",
+        "url": "https://github.com/AswathyAln/rag-eval-workbench",
+        "source": "github.com"
+      },
+      {
+        "name": "Reward Hacking Benchmark",
+        "category": "Reward hacking",
+        "url": "https://github.com/NamkhangNLe/reward-hacking-benchmark",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "datasets": [
       {
