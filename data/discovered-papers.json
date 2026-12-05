@@ -7524,5 +7524,41 @@
     "url": "https://www.lesswrong.com/posts/Zzc4JLBpTyxvmyTv5/user-awareness-in-grading-safety-research-proposals",
     "confidence": "Broad",
     "matchedBy": "hidden reasoning"
+  },
+  {
+    "title": "How a secret loyalty data poisoning attack could backfire on the attacker and trigger loss-of-control",
+    "topic": "Secret loyalties",
+    "kind": "LessWrong",
+    "authors": "knottwill",
+    "year": 2026,
+    "publishedAt": "2026-12-04",
+    "summary": "Secret loyalty data poisoning attacks are designed to make an AI system covertly advance the interests of a specific principal (e.g., a person, an organisation, a government, or a.",
+    "url": "https://www.lesswrong.com/posts/34p9oEeisq8wMJAbM/how-a-secret-loyalty-data-poisoning-attack-could-backfire-on",
+    "confidence": "High",
+    "matchedBy": "secret loyalty data poisoning"
+  },
+  {
+    "title": "Detecting Steganographic Reasoning Capability via Transfer Learning Effects",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "tvb",
+    "year": 2026,
+    "publishedAt": "2026-12-04",
+    "summary": "This work was done as part of the Meridian Visiting Researcher Programme and the MARS V AI Safety Research Fellowship , with funding from Coefficient.",
+    "url": "https://www.lesswrong.com/posts/yg46hoKTRPE8AYGRq/detecting-steganographic-reasoning-capability-via-transfer",
+    "confidence": "Medium",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Does RLVR make Olmo a reward seeker? No",
+    "topic": "Model forensics",
+    "kind": "LessWrong",
+    "authors": "vigji",
+    "year": 2026,
+    "publishedAt": "2026-12-04",
+    "summary": "tl;dr During the ARENA 9.0 course I tried to replicate Measuring Reward-Seeking via Contrastive Belief Updates by Apollo Research and OpenAI using Olmo 3 , a thoroughly documented open model that published checkpoints pre and post.",
+    "url": "https://www.lesswrong.com/posts/2pg5GLSY33DDjaRZT/does-rlvr-make-olmo-a-reward-seeker-no",
+    "confidence": "Broad",
+    "matchedBy": "contrastive belief updates"
   }
 ]

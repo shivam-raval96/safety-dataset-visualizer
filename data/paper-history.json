@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-05",
+    "papers": [
+      {
+        "title": "How a secret loyalty data poisoning attack could backfire on the attacker and trigger loss-of-control",
+        "topic": "Secret loyalties",
+        "kind": "LessWrong",
+        "authors": "knottwill",
+        "url": "https://www.lesswrong.com/posts/34p9oEeisq8wMJAbM/how-a-secret-loyalty-data-poisoning-attack-could-backfire-on"
+      },
+      {
+        "title": "Detecting Steganographic Reasoning Capability via Transfer Learning Effects",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "tvb",
+        "url": "https://www.lesswrong.com/posts/yg46hoKTRPE8AYGRq/detecting-steganographic-reasoning-capability-via-transfer"
+      },
+      {
+        "title": "Does RLVR make Olmo a reward seeker? No",
+        "topic": "Model forensics",
+        "kind": "LessWrong",
+        "authors": "vigji",
+        "url": "https://www.lesswrong.com/posts/2pg5GLSY33DDjaRZT/does-rlvr-make-olmo-a-reward-seeker-no"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "papers": [
       {
