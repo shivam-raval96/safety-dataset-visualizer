@@ -7310,3 +7310,152 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, hacking, reward
 - description: Diagnostic benchmark for reward hacking in multi-turn agentic RL (RLVR).
 - discovery-source: https://github.com/NamkhangNLe/reward-hacking-benchmark
+
+## Evaluation Awareness Disclosure Audit
+
+- organization: arshyagaur
+- category: Eval awareness
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-04
+- license: Unknown
+- citations: 0
+- url: https://github.com/arshyagaur/evaluation-awareness-disclosure-audit
+- tags: github release, awareness, evaluation
+- description: Research codebook and claim-level dataset auditing evaluation awareness disclosure in frontier AI safety reports.
+- discovery-source: https://github.com/arshyagaur/evaluation-awareness-disclosure-audit
+
+## Eval Awareness Caveats
+
+- organization: samm393
+- category: Eval awareness
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-04
+- license: Unknown
+- citations: 0
+- url: https://github.com/samm393/eval-awareness-caveats
+- tags: github release, awareness, eval
+- description: How often AI safety papers, posts and system cards caveat their results with eval awareness, 2022-2026.
+- discovery-source: https://github.com/samm393/eval-awareness-caveats
+
+## Capability Elicitation And Sandbagging Evaluation On Mmlu
+
+- organization: OreofeJ
+- category: Eval awareness
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-04
+- license: Unknown
+- citations: 0
+- url: https://github.com/OreofeJ/Capability-Elicitation-and-Sandbagging-Evaluation-on-MMLU
+- tags: github release, evaluation, sandbagging
+- description: Evaluating Selective Dangerous Capability Suppression) and Constrained Chain-of-Thought Recovery in Selected Open-Weight LLMs.
+- discovery-source: https://github.com/OreofeJ/Capability-Elicitation-and-Sandbagging-Evaluation-on-MMLU
+
+## JailBreakV_28K
+
+- organization: wangyongshan
+- category: Jailbreak / red-teaming
+- samples: 28.3k
+- year: 2026
+- published-at: 2026-12-04
+- license: MIT
+- citations: 0
+- url: https://huggingface.co/datasets/wangyongshan/JailBreakV-28k
+- tags: Unknown
+- description: ⛓‍💥 JailBreakV-28K: A Benchmark for Assessing the Robustness of MultiModal Large Language Models against Jailbreak Attacks 🌐 GitHub | 🛎 Project Page ｜ 👉.
+
+## Local Ai Benchmark
+
+- organization: wafaa0FA
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-04
+- license: MIT
+- citations: 0
+- url: https://github.com/wafaa0FA/local-ai-benchmark
+- tags: github release, refusal
+- description: Deterministic benchmark harness for local LLMs on security tasks: classification, extraction, grounded answers and refusal decisions.
+- discovery-source: https://github.com/wafaa0FA/local-ai-benchmark
+
+## AI Citation Bias Index
+
+- organization: wolfnuker
+- category: Bias
+- samples: 11
+- year: 2026
+- published-at: 2026-12-05
+- license: CC BY SA 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/wolfnuker/ai-citation-bias-index
+- tags: llm-evaluation, generative-search, answer-engines, citation, position-bias, self-preference, inspect-ai
+- description: AI Citation Bias Index When an answer engine picks which web pages to cite, does it favour pages its own model family wrote, or.
+
+## Llm Trustworthiness Evaluation
+
+- organization: SALAHd8
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-04
+- license: Unknown
+- citations: 0
+- url: https://github.com/SALAHd8/llm-trustworthiness-evaluation
+- tags: github release, bias, stereotype
+- description: LLM trustworthiness evaluation using Qwen2.5 and DecodingTrust, covering toxicity, stereotype bias, privacy, and mitigation strategies.
+- discovery-source: https://github.com/SALAHd8/llm-trustworthiness-evaluation
+
+## Commitment-failure outputs of sub-10B LLMs (reproduction of arXiv 2605.22007)
+
+- organization: Neurips-2026-MLIntern-Repro
+- category: Deception
+- samples: 84k
+- year: 2026
+- published-at: 2026-12-05
+- license: CC BY SA 3.0
+- citations: 0
+- url: https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/repro-2605.22007-hallucination-commitment
+- tags: hallucination, llm-evaluation, reproducibility, calibration
+- description: Commitment-failure outputs of sub-10B LLMs (reproduction of arXiv 2605.22007) This dataset contains per-question outputs from a reproduction of arXiv 2605.22007, "Hallucination as Commitment Failure.
+
+## Model Benchmark
+
+- organization: thelaggingway
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-04
+- license: Unknown
+- citations: 0
+- url: https://github.com/thelaggingway/model-benchmark
+- tags: github release, hallucination
+- description: Harness-agnostic LLM & agent benchmark with session-log telemetry, anti-hallucination traps, ops/CLI tasks, and TokenWatch API pricing.
+- discovery-source: https://github.com/thelaggingway/model-benchmark
+
+## AgentOrdeal
+
+- organization: saloni-garg
+- category: Agentic
+- samples: 101
+- year: 2026
+- published-at: 2026-12-05
+- license: MIT
+- citations: 0
+- url: https://huggingface.co/datasets/saloni-garg/agentordeal
+- tags: agents, security, mcp, prompt-injection, evaluation, red-teaming, ai-agents, llm-security
+- description: AgentOrdeal — a reproducible benchmark for autonomous agent security The biggest agent security benchmark by scenario count. Battery 1.3.0 carries 1,183 security scenarios —.
+
+## Open-Source AI Agent Security Tools
+
+- organization: lcaladoferreira
+- category: Agentic
+- samples: 29
+- year: 2026
+- published-at: 2026-12-05
+- license: MIT
+- citations: 0
+- url: https://huggingface.co/datasets/lcaladoferreira/ai-agent-security-tools
+- tags: agents, ai-safety, security, mcp, claude-code, prompt-injection
+- description: Open-Source AI Agent Security Tools (December 2026) 29 actively maintained open-source projects that automate security controls for AI coding agents: MCP server scanners, agent-skill.

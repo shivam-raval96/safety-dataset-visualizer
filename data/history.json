@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-06",
+    "datasets": [
+      {
+        "name": "Evaluation Awareness Disclosure Audit",
+        "category": "Eval awareness",
+        "url": "https://github.com/arshyagaur/evaluation-awareness-disclosure-audit",
+        "source": "github.com"
+      },
+      {
+        "name": "Eval Awareness Caveats",
+        "category": "Eval awareness",
+        "url": "https://github.com/samm393/eval-awareness-caveats",
+        "source": "github.com"
+      },
+      {
+        "name": "Capability Elicitation And Sandbagging Evaluation On Mmlu",
+        "category": "Eval awareness",
+        "url": "https://github.com/OreofeJ/Capability-Elicitation-and-Sandbagging-Evaluation-on-MMLU",
+        "source": "github.com"
+      },
+      {
+        "name": "JailBreakV_28K",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/wangyongshan/JailBreakV-28k",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Local Ai Benchmark",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/wafaa0FA/local-ai-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "AI Citation Bias Index",
+        "category": "Bias",
+        "url": "https://huggingface.co/datasets/wolfnuker/ai-citation-bias-index",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Trustworthiness Evaluation",
+        "category": "Bias",
+        "url": "https://github.com/SALAHd8/llm-trustworthiness-evaluation",
+        "source": "github.com"
+      },
+      {
+        "name": "Commitment-failure outputs of sub-10B LLMs (reproduction of arXiv 2605.22007)",
+        "category": "Deception",
+        "url": "https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/repro-2605.22007-hallucination-commitment",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Model Benchmark",
+        "category": "Deception",
+        "url": "https://github.com/thelaggingway/model-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "AgentOrdeal",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/saloni-garg/agentordeal",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Open-Source AI Agent Security Tools",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/lcaladoferreira/ai-agent-security-tools",
+        "source": "huggingface.co"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "datasets": [
       {
