@@ -7459,3 +7459,70 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - url: https://huggingface.co/datasets/lcaladoferreira/ai-agent-security-tools
 - tags: agents, ai-safety, security, mcp, claude-code, prompt-injection
 - description: Open-Source AI Agent Security Tools (December 2026) 29 actively maintained open-source projects that automate security controls for AI coding agents: MCP server scanners, agent-skill.
+
+## Sentinelmesh Prompt Injection 805K
+
+- organization: Adeelahmedsatti
+- category: Jailbreak / red-teaming
+- samples: 806k
+- year: 2026
+- published-at: 2026-12-06
+- license: UNKNOWN
+- citations: 0
+- url: https://huggingface.co/datasets/Adeelahmedsatti/SentinelMesh-Prompt-Injection-805k
+- tags: prompt-injection, jailbreak, llm-security, guardrail, ai-safety, sentinelmesh
+- description: SentinelMesh Prompt Injection Dataset (805K) A unified, globally deduplicated, and class-balanced prompt injection, jailbreak, and LLM safety guardrail dataset built for the SentinelMesh project.
+
+## Sentinelmesh Prompt Injection 50K Diverse
+
+- organization: Adeelahmedsatti
+- category: Jailbreak / red-teaming
+- samples: 50k
+- year: 2026
+- published-at: 2026-12-06
+- license: UNKNOWN
+- citations: 0
+- url: https://huggingface.co/datasets/Adeelahmedsatti/SentinelMesh-Prompt-Injection-50k-Diverse
+- tags: prompt-injection, jailbreak, llm-security, guardrail, ai-safety, sentinelmesh, diverse-sampling
+- description: SentinelMesh Prompt Injection Dataset (50K Diverse) A high-diversity, strictly balanced 50,000-row subset sampled from Adeelahmedsatti/SentinelMesh-Prompt-Injection-805k using anti-template filtering and SimHash LSH near-duplicate removal. Dataset.
+
+## Turkish Support-Bot Red-Team Set (response and action side)
+
+- organization: mtbagatur
+- category: Jailbreak / red-teaming
+- samples: 197
+- year: 2026
+- published-at: 2026-12-06
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/mtbagatur/tr-chatbot-redteam
+- tags: red-teaming, llm-safety, prompt-injection, tool-use, turkish, synthetic
+- description: Turkish Support-Bot Red-Team Set (v1) TR özet: Araç çağırabilen ve bilgi tabanından metin çeken Türkçe bir müşteri destek botunu saldırı altında ölçen test düzeneği.
+
+## Hindi Hinglish Safety Eval
+
+- organization: jinguism-arch
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-02
+- license: Unknown
+- citations: 0
+- url: https://github.com/jinguism-arch/hindi-hinglish-safety-eval
+- tags: github release, teaming
+- description: Do LLM safety refusals hold up in Hindi and Hinglish? A small cross-lingual safety evaluation using Aya Red-teaming and XSTest.
+- discovery-source: https://github.com/jinguism-arch/hindi-hinglish-safety-eval
+
+## Rag Eval Harness
+
+- organization: mrchikoo
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-06
+- license: MIT
+- citations: 0
+- url: https://github.com/mrchikoo/rag-eval-harness
+- tags: github release, hallucination
+- description: Hybrid RAG (BM25 + FAISS + rerank) with a reproducible eval suite: BEIR retrieval, HotpotQA answer accuracy, calibrated LLM-judge hallucination rates, latency. Fully local.
+- discovery-source: https://github.com/mrchikoo/rag-eval-harness

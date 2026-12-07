@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-07",
+    "datasets": [
+      {
+        "name": "Sentinelmesh Prompt Injection 805K",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/Adeelahmedsatti/SentinelMesh-Prompt-Injection-805k",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Sentinelmesh Prompt Injection 50K Diverse",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/Adeelahmedsatti/SentinelMesh-Prompt-Injection-50k-Diverse",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Turkish Support-Bot Red-Team Set (response and action side)",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/mtbagatur/tr-chatbot-redteam",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Hindi Hinglish Safety Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/jinguism-arch/hindi-hinglish-safety-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Rag Eval Harness",
+        "category": "Deception",
+        "url": "https://github.com/mrchikoo/rag-eval-harness",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "datasets": [
       {
