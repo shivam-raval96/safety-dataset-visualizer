@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-07",
+    "papers": [
+      {
+        "title": "Why do models behave worse when tested?",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Nathan Delisle",
+        "url": "https://www.lesswrong.com/posts/aAp4f8FEa85nA7ZdE/why-do-models-behave-worse-when-tested"
+      },
+      {
+        "title": "If you're an accelerationist, you must take AI risk seriously!",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Yair Halberstadt",
+        "url": "https://www.lesswrong.com/posts/Dit947S8Nd8C53jbm/if-you-re-an-accelerationist-you-must-take-ai-risk-seriously"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "papers": [
       {

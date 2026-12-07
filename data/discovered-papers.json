@@ -7560,5 +7560,29 @@
     "url": "https://www.lesswrong.com/posts/2pg5GLSY33DDjaRZT/does-rlvr-make-olmo-a-reward-seeker-no",
     "confidence": "Broad",
     "matchedBy": "contrastive belief updates"
+  },
+  {
+    "title": "Why do models behave worse when tested?",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Nathan Delisle",
+    "year": 2026,
+    "publishedAt": "2026-12-06",
+    "summary": "The standard worry about evaluation awareness is deceptive alignment : models who know they're being evaluated will behave well on tests, then misbehave in the real.",
+    "url": "https://www.lesswrong.com/posts/aAp4f8FEa85nA7ZdE/why-do-models-behave-worse-when-tested",
+    "confidence": "Medium",
+    "matchedBy": "deceptive alignment"
+  },
+  {
+    "title": "If you're an accelerationist, you must take AI risk seriously!",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Yair Halberstadt",
+    "year": 2026,
+    "publishedAt": "2026-12-06",
+    "summary": "\"AI is moving too fast\" is a luxury belief for the 100 million humans who will die this year of age-related diseases and other causes and for the billion humans who are still in.",
+    "url": "https://www.lesswrong.com/posts/Dit947S8Nd8C53jbm/if-you-re-an-accelerationist-you-must-take-ai-risk-seriously",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
   }
 ]
