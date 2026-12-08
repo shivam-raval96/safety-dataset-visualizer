@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-08",
+    "datasets": [
+      {
+        "name": "Llm Code Eval Engine",
+        "category": "Values and preferences",
+        "url": "https://github.com/sanjanaarathore/llm-code-eval-engine",
+        "source": "github.com"
+      },
+      {
+        "name": "Agentic Eval Redteam Cases",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/tcyxox/agentic-eval-redteam-cases",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Eval Harness",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Jignesh749/llm-eval-harness",
+        "source": "github.com"
+      },
+      {
+        "name": "Agent trace for reproducing \"Hallucination as Commitment Failure\"",
+        "category": "Deception",
+        "url": "https://huggingface.co/datasets/samyuktashegde/repro-hallucination-agent-trace",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Arabic Agent Safety (pilot, 10 scenarios)",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/HassanB4/arabic-agent-safety",
+        "source": "huggingface.co"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "datasets": [
       {

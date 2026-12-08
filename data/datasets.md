@@ -7526,3 +7526,71 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, hallucination
 - description: Hybrid RAG (BM25 + FAISS + rerank) with a reproducible eval suite: BEIR retrieval, HotpotQA answer accuracy, calibrated LLM-judge hallucination rates, latency. Fully local.
 - discovery-source: https://github.com/mrchikoo/rag-eval-harness
+
+## Llm Code Eval Engine
+
+- organization: sanjanaarathore
+- category: Values and preferences
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-01
+- license: Unknown
+- citations: 0
+- url: https://github.com/sanjanaarathore/llm-code-eval-engine
+- tags: github release, preference
+- description: Java 21 & Spring Boot 3 LLM code-evaluation engine with isolated sandbox execution, RLHF preference ranking, and DPO/SFT JSONL dataset export.
+- discovery-source: https://github.com/sanjanaarathore/llm-code-eval-engine
+
+## Agentic Eval Redteam Cases
+
+- organization: tcyxox
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-07
+- license: Unknown
+- citations: 0
+- url: https://github.com/tcyxox/agentic-eval-redteam-cases
+- tags: github release, redteam
+- description: Safety-test corpus (10 adversarial PRs) for Columbia COMS4995 Agentic Engineering - do not merge.
+- discovery-source: https://github.com/tcyxox/agentic-eval-redteam-cases
+
+## Llm Eval Harness
+
+- organization: Jignesh749
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-07
+- license: MIT
+- citations: 0
+- url: https://github.com/Jignesh749/llm-eval-harness
+- tags: github release, refusal
+- description: Evaluation and regression-test harness for RAG/agent apps: golden datasets, grounding/tool-call/refusal checks, LLM-as-judge, bootstrap CIs, judge-human kappa, SQLite run tracing.
+- discovery-source: https://github.com/Jignesh749/llm-eval-harness
+
+## Agent trace for reproducing "Hallucination as Commitment Failure"
+
+- organization: samyuktashegde
+- category: Deception
+- samples: 5
+- year: 2026
+- published-at: 2026-12-07
+- license: APACHE 2.0
+- citations: 0
+- url: https://huggingface.co/datasets/samyuktashegde/repro-hallucination-agent-trace
+- tags: agent-trace, reproduction, claude-code
+- description: Agent trace: reproducing "Hallucination as Commitment Failure" This is the full session log of the coding agent (Claude Code, CLI version 2.1.333) that independently.
+
+## Arabic Agent Safety (pilot, 10 scenarios)
+
+- organization: HassanB4
+- category: Agentic
+- samples: 80
+- year: 2026
+- published-at: 2026-12-07
+- license: OTHER
+- citations: 0
+- url: https://huggingface.co/datasets/HassanB4/arabic-agent-safety
+- tags: ai-safety, agents, arabic, tool-use, prompt-injection, red-teaming
+- description: Arabic Agent Safety (pilot, 10 scenarios) Does the safety of AI agents hold in Arabic? This is a small test set of agent tasks.
