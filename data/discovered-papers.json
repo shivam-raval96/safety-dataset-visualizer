@@ -7584,5 +7584,53 @@
     "url": "https://www.lesswrong.com/posts/Dit947S8Nd8C53jbm/if-you-re-an-accelerationist-you-must-take-ai-risk-seriously",
     "confidence": "Broad",
     "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Bohan Lyu et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-02",
+    "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer.",
+    "url": "https://arxiv.org/abs/2612.03329",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Open-weight replication of Redwood’s trusted monitoring protocol yields higher safety scores when employing white-box methods",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Raphael Khalid",
+    "year": 2026,
+    "publishedAt": "2026-12-07",
+    "summary": "By Raphael Khalid, Polina Vishnevskaya | Funded by BlueDot’s Rapid Grant | GitHub Repo Background & context In November 2026, Anthropic decided to delay pretraining of its next model by at least 6 weeks to work on safety and security ( Amodei, 2026.",
+    "url": "https://www.lesswrong.com/posts/KzjFEF6GboGtXrB94/open-weight-replication-of-redwood-s-trusted-monitoring-2",
+    "confidence": "High",
+    "matchedBy": "trusted monitoring"
+  },
+  {
+    "title": "Center on Long-Term Risk: Review of 2026 & Plans for 2027",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Tristan Cook",
+    "year": 2026,
+    "publishedAt": "2026-12-07",
+    "summary": "This is a brief overview of our activities in 2026 and our plans for.",
+    "url": "https://www.lesswrong.com/posts/kAkNfvQnv95Hkf49X/center-on-long-term-risk-review-of-2026-and-plans-for-2027",
+    "confidence": "Broad",
+    "matchedBy": "emergent misalignment"
+  },
+  {
+    "title": "In-frame vs out-of-frame critique",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Raymond Douglas",
+    "year": 2026,
+    "publishedAt": "2026-12-07",
+    "summary": "In brief: An in-frame critique of a perspective or entity takes that thing’s frame — the goals and assumptions it operates within — for granted, whereas an out-of-frame critique does.",
+    "url": "https://www.lesswrong.com/posts/mzngtPHxwbgRh5n2n/in-frame-vs-out-of-frame-critique",
+    "confidence": "Broad",
+    "matchedBy": "eval awareness"
   }
 ]

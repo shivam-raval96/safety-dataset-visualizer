@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-08",
+    "papers": [
+      {
+        "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Bohan Lyu et al.",
+        "url": "https://arxiv.org/abs/2612.03329"
+      },
+      {
+        "title": "Open-weight replication of Redwood’s trusted monitoring protocol yields higher safety scores when employing white-box methods",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Raphael Khalid",
+        "url": "https://www.lesswrong.com/posts/KzjFEF6GboGtXrB94/open-weight-replication-of-redwood-s-trusted-monitoring-2"
+      },
+      {
+        "title": "Center on Long-Term Risk: Review of 2026 & Plans for 2027",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Tristan Cook",
+        "url": "https://www.lesswrong.com/posts/kAkNfvQnv95Hkf49X/center-on-long-term-risk-review-of-2026-and-plans-for-2027"
+      },
+      {
+        "title": "In-frame vs out-of-frame critique",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Raymond Douglas",
+        "url": "https://www.lesswrong.com/posts/mzngtPHxwbgRh5n2n/in-frame-vs-out-of-frame-critique"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "papers": [
       {
