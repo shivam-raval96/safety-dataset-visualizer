@@ -7632,5 +7632,41 @@
     "url": "https://www.lesswrong.com/posts/mzngtPHxwbgRh5n2n/in-frame-vs-out-of-frame-critique",
     "confidence": "Broad",
     "matchedBy": "eval awareness"
+  },
+  {
+    "title": "Network-First Alignment: Network Analytics and Predictive Contagion Dynamics for Selective Supervision of Coding Agents",
+    "topic": "Swarm misalignment",
+    "kind": "Paper",
+    "authors": "Francisco Marín Ruz et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-02",
+    "summary": "Alignment research evaluates, benchmarks and steers individual AI.",
+    "url": "https://arxiv.org/abs/2612.04738",
+    "confidence": "Broad",
+    "matchedBy": "collective misalignment"
+  },
+  {
+    "title": "Midtraining is still underexplored",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "MilesTS",
+    "year": 2026,
+    "publishedAt": "2026-12-08",
+    "summary": "Recent papers like Stress-Testing Alignment Midtraining have created an impression that midtraining [1] is not a promising alignment.",
+    "url": "https://www.lesswrong.com/posts/5kAepJALsk5SfyLnE/midtraining-is-still-underexplored",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "The Need for Cheating Model Organisms Beyond Coding",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Nathan Weldegiorgis",
+    "year": 2026,
+    "publishedAt": "2026-12-08",
+    "summary": "AI workflows are moving from single-agent tasks towards complicated setups of multi-agent.",
+    "url": "https://www.lesswrong.com/posts/8nbcSZgfmsZKfyaAv/the-need-for-cheating-model-organisms-beyond-coding-1",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
   }
 ]

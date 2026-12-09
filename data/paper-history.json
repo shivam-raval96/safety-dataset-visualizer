@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-09",
+    "papers": [
+      {
+        "title": "Network-First Alignment: Network Analytics and Predictive Contagion Dynamics for Selective Supervision of Coding Agents",
+        "topic": "Swarm misalignment",
+        "kind": "Paper",
+        "authors": "Francisco Marín Ruz et al.",
+        "url": "https://arxiv.org/abs/2612.04738"
+      },
+      {
+        "title": "Midtraining is still underexplored",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "MilesTS",
+        "url": "https://www.lesswrong.com/posts/5kAepJALsk5SfyLnE/midtraining-is-still-underexplored"
+      },
+      {
+        "title": "The Need for Cheating Model Organisms Beyond Coding",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Nathan Weldegiorgis",
+        "url": "https://www.lesswrong.com/posts/8nbcSZgfmsZKfyaAv/the-need-for-cheating-model-organisms-beyond-coding-1"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "papers": [
       {
