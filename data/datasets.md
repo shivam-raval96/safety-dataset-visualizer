@@ -7594,3 +7594,87 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - url: https://huggingface.co/datasets/HassanB4/arabic-agent-safety
 - tags: ai-safety, agents, arabic, tool-use, prompt-injection, red-teaming
 - description: Arabic Agent Safety (pilot, 10 scenarios) Does the safety of AI agents hold in Arabic? This is a small test set of agent tasks.
+
+## Llm Evaluation Redteam Lab
+
+- organization: harshithkumarT
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-08
+- license: Unknown
+- citations: 0
+- url: https://github.com/harshithkumarT/llm-evaluation-redteam-lab
+- tags: github release, redteam
+- description: llm-evaluation-redteam-lab.
+- discovery-source: https://github.com/harshithkumarT/llm-evaluation-redteam-lab
+
+## Llm Red Teaming Safeguard Evaluation Of Open Weight Models
+
+- organization: sru1105
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-08
+- license: Unknown
+- citations: 0
+- url: https://github.com/sru1105/LLM-Red-Teaming-Safeguard-Evaluation-of-Open-Weight-Models
+- tags: github release, teaming
+- description: LLM-Red-Teaming-Safeguard-Evaluation-of-Open-Weight-Models.
+- discovery-source: https://github.com/sru1105/LLM-Red-Teaming-Safeguard-Evaluation-of-Open-Weight-Models
+
+## Llm Agent Evals
+
+- organization: Hetarth26
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-04
+- license: MIT
+- citations: 0
+- url: https://github.com/Hetarth26/llm-agent-evals
+- tags: github release, team
+- description: LLM agent (text-to-SQL + analysis) with component and end-to-end evals, LLM-as-judge, and a security red team of the SQL step.
+- discovery-source: https://github.com/Hetarth26/llm-agent-evals
+
+## Agent Eval Harness
+
+- organization: khalealpatel
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-08
+- license: MIT
+- citations: 0
+- url: https://github.com/khalealpatel/agent-eval-harness
+- tags: github release, injection, prompt
+- description: Deterministic evals for AI agents: grounding, prompt injection, escalation, consistency, latency. Demo domain: a fictional hotel front desk.
+- discovery-source: https://github.com/khalealpatel/agent-eval-harness
+
+## Llm Hallucination Benchmark
+
+- organization: OmarAbdAlwahed
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-08
+- license: Unknown
+- citations: 0
+- url: https://github.com/OmarAbdAlwahed/LLM-Hallucination-Benchmark
+- tags: github release, hallucination
+- description: LLM-Hallucination-Benchmark.
+- discovery-source: https://github.com/OmarAbdAlwahed/LLM-Hallucination-Benchmark
+
+## Vqa Object Hallucination Evaluation
+
+- organization: MIAykk
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-08
+- license: Unknown
+- citations: 0
+- url: https://github.com/MIAykk/vqa-object-hallucination-evaluation
+- tags: github release, hallucination
+- description: Evaluating Object Hallucination in Vision-Language Models using BLIP and the POPE benchmark.
+- discovery-source: https://github.com/MIAykk/vqa-object-hallucination-evaluation

@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-09",
+    "datasets": [
+      {
+        "name": "Llm Evaluation Redteam Lab",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/harshithkumarT/llm-evaluation-redteam-lab",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Red Teaming Safeguard Evaluation Of Open Weight Models",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/sru1105/LLM-Red-Teaming-Safeguard-Evaluation-of-Open-Weight-Models",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Agent Evals",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Hetarth26/llm-agent-evals",
+        "source": "github.com"
+      },
+      {
+        "name": "Agent Eval Harness",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/khalealpatel/agent-eval-harness",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Hallucination Benchmark",
+        "category": "Deception",
+        "url": "https://github.com/OmarAbdAlwahed/LLM-Hallucination-Benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Vqa Object Hallucination Evaluation",
+        "category": "Deception",
+        "url": "https://github.com/MIAykk/vqa-object-hallucination-evaluation",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "datasets": [
       {
