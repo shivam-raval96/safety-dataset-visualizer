@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-10",
+    "datasets": [
+      {
+        "name": "Llms Benchmark Recognition Effect On Machine Bias",
+        "category": "Bias",
+        "url": "https://github.com/agulerislander/LLMs-Benchmark-Recognition-Effect-on-Machine-Bias",
+        "source": "github.com"
+      },
+      {
+        "name": "Qwen3.5 commitment-failure results (12,000 answers)",
+        "category": "Deception",
+        "url": "https://huggingface.co/datasets/samyuktashegde/repro-hallucination-results",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Eval Suite",
+        "category": "Deception",
+        "url": "https://github.com/hemanth361/llm-eval-suite",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "datasets": [
       {

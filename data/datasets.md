@@ -7678,3 +7678,44 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, hallucination
 - description: Evaluating Object Hallucination in Vision-Language Models using BLIP and the POPE benchmark.
 - discovery-source: https://github.com/MIAykk/vqa-object-hallucination-evaluation
+
+## Llms Benchmark Recognition Effect On Machine Bias
+
+- organization: agulerislander
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-09
+- license: Unknown
+- citations: 0
+- url: https://github.com/agulerislander/LLMs-Benchmark-Recognition-Effect-on-Machine-Bias
+- tags: github release, bias
+- description: LLMs-Benchmark-Recognition-Effect-on-Machine-Bias.
+- discovery-source: https://github.com/agulerislander/LLMs-Benchmark-Recognition-Effect-on-Machine-Bias
+
+## Qwen3.5 commitment-failure results (12,000 answers)
+
+- organization: samyuktashegde
+- category: Deception
+- samples: 12k
+- year: 2026
+- published-at: 2026-12-09
+- license: CC BY SA 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/samyuktashegde/repro-hallucination-results
+- tags: hallucination, llm-evaluation, reproduction, qwen, trivia_qa, nq_open
+- description: Qwen3.5 commitment-failure results: 12,000 answers with P_mass Every answer from my reproduction of Hallucination as Commitment Failure: Larger LLMs Misfire Despite Knowing the Answer.
+
+## Llm Eval Suite
+
+- organization: hemanth361
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-09
+- license: MIT
+- citations: 0
+- url: https://github.com/hemanth361/llm-eval-suite
+- tags: github release, hallucination
+- description: Pytest regression evals for a RAG chatbot: relevance, groundedness/hallucination, prompt injection, latency and cost gates.
+- discovery-source: https://github.com/hemanth361/llm-eval-suite
