@@ -7668,5 +7668,77 @@
     "url": "https://www.lesswrong.com/posts/8nbcSZgfmsZKfyaAv/the-need-for-cheating-model-organisms-beyond-coding-1",
     "confidence": "Broad",
     "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Rare Events May Dominate Misalignment Risk",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Jérémy Scheurer",
+    "year": 2026,
+    "publishedAt": "2026-12-09",
+    "summary": "Summary Recent system cards report that AI models misbehave less often, but the total harm they cause can still.",
+    "url": "https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk",
+    "confidence": "Medium",
+    "matchedBy": "deceptive alignment"
+  },
+  {
+    "title": "Should We Pause False Facts Science for the sake of Preserving Trust in Deals with AI?",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Jason Zeng",
+    "year": 2026,
+    "publishedAt": "2026-12-09",
+    "summary": "Here’s a concern: if we try to control LLMs by implanting false beliefs into them, we might undermine our credibility when we honestly offer them a.",
+    "url": "https://www.lesswrong.com/posts/vnmkLxww8oTtLLvZc/should-we-pause-false-facts-science-for-the-sake-of",
+    "confidence": "Medium",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "How Will AIs Respond to Moral Uncertainty?",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Zach Thornton",
+    "year": 2026,
+    "publishedAt": "2026-12-09",
+    "summary": "Epistemic status: Below I share some preliminary results from an exploratory eval with a full analysis in.",
+    "url": "https://www.lesswrong.com/posts/rdJqNS5tAt55bY9Xy/how-will-ais-respond-to-moral-uncertainty",
+    "confidence": "Broad",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Pacing will look great in most worlds",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Akshay Iyer",
+    "year": 2026,
+    "publishedAt": "2026-12-09",
+    "summary": "Dario recently said (On the highest EV actions to take today) \"... mostly it's each side slowing itself down plus the US blocking theft and the shipment of materials to China. I think there's a strong chance that can give us at least an extra year or two in.",
+    "url": "https://www.lesswrong.com/posts/3itc5JGXmkdMs9sBZ/pacing-will-look-great-in-most-worlds",
+    "confidence": "Broad",
+    "matchedBy": "eval awareness"
+  },
+  {
+    "title": "Please don't filter pretraining data",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "jonathanbreitg",
+    "year": 2026,
+    "publishedAt": "2026-12-09",
+    "summary": "EDIT: As pointed out by dprkay I got this completely wrong, apparently they were only filtering out transcripts from the papers (even though the language in the quote here really seems to imply otherwise \"pretraining documents describing.",
+    "url": "https://www.lesswrong.com/posts/eNWs5hTbCLHLrnGwK/please-don-t-filter-pretraining-data",
+    "confidence": "Broad",
+    "matchedBy": "alignment faking"
+  },
+  {
+    "title": "To Think or To Hide? That is the question. How well does CoT monitorability fare in looped transformers?",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Shagun Chadha",
+    "year": 2026,
+    "publishedAt": "2026-12-09",
+    "summary": "Introduction Arguments in favour of and against Chain-of-Thought Monitorability have existed ever since it was introduced as a.",
+    "url": "https://www.lesswrong.com/posts/me7tuLpgXjGt89DqK/to-think-or-to-hide-that-is-the-question-how-well-does-cot",
+    "confidence": "Broad",
+    "matchedBy": "alignment faking"
   }
 ]

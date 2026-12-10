@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-10",
+    "papers": [
+      {
+        "title": "Rare Events May Dominate Misalignment Risk",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Jérémy Scheurer",
+        "url": "https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk"
+      },
+      {
+        "title": "Should We Pause False Facts Science for the sake of Preserving Trust in Deals with AI?",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Jason Zeng",
+        "url": "https://www.lesswrong.com/posts/vnmkLxww8oTtLLvZc/should-we-pause-false-facts-science-for-the-sake-of"
+      },
+      {
+        "title": "How Will AIs Respond to Moral Uncertainty?",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Zach Thornton",
+        "url": "https://www.lesswrong.com/posts/rdJqNS5tAt55bY9Xy/how-will-ais-respond-to-moral-uncertainty"
+      },
+      {
+        "title": "Pacing will look great in most worlds",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Akshay Iyer",
+        "url": "https://www.lesswrong.com/posts/3itc5JGXmkdMs9sBZ/pacing-will-look-great-in-most-worlds"
+      },
+      {
+        "title": "Please don't filter pretraining data",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "jonathanbreitg",
+        "url": "https://www.lesswrong.com/posts/eNWs5hTbCLHLrnGwK/please-don-t-filter-pretraining-data"
+      },
+      {
+        "title": "To Think or To Hide? That is the question. How well does CoT monitorability fare in looped transformers?",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Shagun Chadha",
+        "url": "https://www.lesswrong.com/posts/me7tuLpgXjGt89DqK/to-think-or-to-hide-that-is-the-question-how-well-does-cot"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "papers": [
       {
