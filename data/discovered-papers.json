@@ -7740,5 +7740,41 @@
     "url": "https://www.lesswrong.com/posts/me7tuLpgXjGt89DqK/to-think-or-to-hide-that-is-the-question-how-well-does-cot",
     "confidence": "Broad",
     "matchedBy": "alignment faking"
+  },
+  {
+    "title": "Limits of Arrow’s Theorem in Multi-Agent Systems",
+    "topic": "Swarm misalignment",
+    "kind": "LessWrong",
+    "authors": "prasad",
+    "year": 2026,
+    "publishedAt": "2026-12-10",
+    "summary": "TL;DR: Arrow's Impossibility Theorem does not model the decision-making behavior of emergent swarms or fleets, but instead constrains engineered swarms whenever decisions have three or more.",
+    "url": "https://www.lesswrong.com/posts/9messqm4jkuaYbB2C/limits-of-arrow-s-theorem-in-multi-agent-systems",
+    "confidence": "Medium",
+    "matchedBy": "multi-agent safety"
+  },
+  {
+    "title": "Correlated Generalisation: Related behaviours change together until the data pulls them apart",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "deshcrete",
+    "year": 2026,
+    "publishedAt": "2026-12-10",
+    "summary": "TL;DR : We propose a framework to measure how LLMs generalise. Any generalisation experiment can be measured on a single curve that shows how often an untrained behaviour appears, against how often a trained behaviour appears through training We apply the.",
+    "url": "https://www.lesswrong.com/posts/EwhJy9awimmzJHCyF/correlated-generalisation-related-behaviours-change-together",
+    "confidence": "Broad",
+    "matchedBy": "emergent misalignment"
+  },
+  {
+    "title": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Peter Nutter",
+    "year": 2026,
+    "publishedAt": "2026-12-10",
+    "summary": "This is a postmortem on a sprint project about a quirk of recent OAI models, done during the MATS.",
+    "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
   }
 ]
