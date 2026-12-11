@@ -7719,3 +7719,72 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, hallucination
 - description: Pytest regression evals for a RAG chatbot: relevance, groundedness/hallucination, prompt injection, latency and cost gates.
 - discovery-source: https://github.com/hemanth361/llm-eval-suite
+
+## Phishing Url Detection Benchmark
+
+- organization: MALENIMURUGAN
+- category: Eval awareness
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-10
+- license: Unknown
+- citations: 0
+- url: https://github.com/MALENIMURUGAN/phishing-url-detection-benchmark
+- tags: github release, aware, deployment, detection, evaluation
+- description: A research-oriented machine learning project focused on phishing URL detection through leakage-aware benchmarking, feature engineering, statistical validation, generalization analysis, and deployment evaluation of multiple.
+- discovery-source: https://github.com/MALENIMURUGAN/phishing-url-detection-benchmark
+
+## Eval Awareness Audit
+
+- organization: ssophiee
+- category: Eval awareness
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-10
+- license: Unknown
+- citations: 0
+- url: https://github.com/ssophiee/eval-awareness-audit
+- tags: github release, awareness, eval
+- description: Claude Code skill: audit AI agent benchmarks for eval awareness triggers (8-factor taxonomy from Li et al. 2026, arXiv:2605.23055).
+- discovery-source: https://github.com/ssophiee/eval-awareness-audit
+
+## Llm Eval Framework
+
+- organization: dvalverd
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-07
+- license: Unknown
+- citations: 0
+- url: https://github.com/dvalverd/llm-eval-framework
+- tags: github release, hallucination
+- description: Evaluation pipeline for LLM responses. TPM work .Tracks exact match, semantic similarity, and hallucination across runs. Results in BigQuery with a Looker Studio dashboard.
+- discovery-source: https://github.com/dvalverd/llm-eval-framework
+
+## Rag Hallucination Eval
+
+- organization: kareemqas
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-10
+- license: MIT
+- citations: 0
+- url: https://github.com/kareemqas/rag-hallucination-eval
+- tags: github release, hallucination
+- description: Measures how much retrieval-augmented generation (RAG) reduces LLM hallucinations: closed-book vs RAG, BM25 and embedding retrieval, Ollama/OpenAI.
+- discovery-source: https://github.com/kareemqas/rag-hallucination-eval
+
+## AgentSkillsPro Skill × Model Eval Runs
+
+- organization: agentskillspro
+- category: Agentic
+- samples: 269.7k
+- year: 2026
+- published-at: 2026-12-10
+- license: OTHER
+- citations: 0
+- url: https://huggingface.co/datasets/agentskillspro/skill-eval-runs
+- tags: agent-skills, claude, evaluation, llm-as-judge, model-outputs
+- description: AgentSkillsPro Skill × Model Eval Runs Do LLMs actually use the skills you give them? This is every judged (skill, model) run from the.

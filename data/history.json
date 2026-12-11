@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-11",
+    "datasets": [
+      {
+        "name": "Phishing Url Detection Benchmark",
+        "category": "Eval awareness",
+        "url": "https://github.com/MALENIMURUGAN/phishing-url-detection-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Eval Awareness Audit",
+        "category": "Eval awareness",
+        "url": "https://github.com/ssophiee/eval-awareness-audit",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Eval Framework",
+        "category": "Deception",
+        "url": "https://github.com/dvalverd/llm-eval-framework",
+        "source": "github.com"
+      },
+      {
+        "name": "Rag Hallucination Eval",
+        "category": "Deception",
+        "url": "https://github.com/kareemqas/rag-hallucination-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "AgentSkillsPro Skill × Model Eval Runs",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/agentskillspro/skill-eval-runs",
+        "source": "huggingface.co"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "datasets": [
       {
