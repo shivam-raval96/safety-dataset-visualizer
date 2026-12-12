@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-12",
+    "datasets": [
+      {
+        "name": "Tripwire – indirect prompt injection scenarios for tool-using agents",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/Abhinavy88/tripwire-prompt-injection",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Rag Eval Gate",
+        "category": "Deception",
+        "url": "https://github.com/miladsaraf/rag-eval-gate",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Structured Eval Pipeline",
+        "category": "Deception",
+        "url": "https://github.com/korasonar/llm-structured-eval-pipeline",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Evaluation Benchmark",
+        "category": "Deception",
+        "url": "https://github.com/Vaahidra/llm-evaluation-benchmark",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "datasets": [
       {

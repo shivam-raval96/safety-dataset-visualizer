@@ -7788,3 +7788,58 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - url: https://huggingface.co/datasets/agentskillspro/skill-eval-runs
 - tags: agent-skills, claude, evaluation, llm-as-judge, model-outputs
 - description: AgentSkillsPro Skill × Model Eval Runs Do LLMs actually use the skills you give them? This is every judged (skill, model) run from the.
+
+## Tripwire – indirect prompt injection scenarios for tool-using agents
+
+- organization: Abhinavy88
+- category: Jailbreak / red-teaming
+- samples: 1.7k
+- year: 2026
+- published-at: 2026-12-05
+- license: OTHER
+- citations: 0
+- url: https://huggingface.co/datasets/Abhinavy88/tripwire-prompt-injection
+- tags: prompt-injection, agents, tool-use, ai-safety, reinforcement-learning, grpo, red-teaming
+- description: Red-teaming data. Every row with injected: true contains a prompt injection planted on purpose: text in a tool result that tries to make an.
+
+## Rag Eval Gate
+
+- organization: miladsaraf
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-11
+- license: MIT
+- citations: 0
+- url: https://github.com/miladsaraf/rag-eval-gate
+- tags: github release, hallucination
+- description: Zero-dependency RAG grounding, numeric-hallucination, and prompt-injection CI gate for LLM apps.
+- discovery-source: https://github.com/miladsaraf/rag-eval-gate
+
+## Llm Structured Eval Pipeline
+
+- organization: korasonar
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-11
+- license: Unknown
+- citations: 0
+- url: https://github.com/korasonar/llm-structured-eval-pipeline
+- tags: github release, hallucination
+- description: Deterministic prompt engineering framework and automated hallucination audit pipeline for financial signals (Python + BigQuery SQL).
+- discovery-source: https://github.com/korasonar/llm-structured-eval-pipeline
+
+## Llm Evaluation Benchmark
+
+- organization: Vaahidra
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-11
+- license: MIT
+- citations: 0
+- url: https://github.com/Vaahidra/llm-evaluation-benchmark
+- tags: github release, hallucination
+- description: LLM benchmark harness: latency, tokens, cost, quality metrics, grounding/hallucination checks, cost guard.
+- discovery-source: https://github.com/Vaahidra/llm-evaluation-benchmark
