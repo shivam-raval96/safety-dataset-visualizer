@@ -7776,5 +7776,41 @@
     "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1",
     "confidence": "Broad",
     "matchedBy": "reward hacking"
+  },
+  {
+    "title": "LLM Obfuscation: Can inference hide training fingerprints captured via power monitoring?",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Simone Gargiulo",
+    "year": 2026,
+    "publishedAt": "2026-12-11",
+    "summary": "TL;DR: We expanded our work on identifying training vs inference workloads by using a current probe attached to the power cable of an NVIDIA.",
+    "url": "https://www.lesswrong.com/posts/Cmafz3bXBewyCf9ce/llm-obfuscation-can-inference-hide-training-fingerprints",
+    "confidence": "Medium",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Can AI autonomously build monitors to oversee other AI agents?",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Qiyang Yao",
+    "year": 2026,
+    "publishedAt": "2026-12-11",
+    "summary": "AI agents are moving into the core of AI R&D and running long-horizon tasks whose length and complexity exceed what we can review and understand on our own, and we need monitors to keep them safe and.",
+    "url": "https://www.lesswrong.com/posts/DzN6SfhcaWvo4d3tn/can-ai-autonomously-build-monitors-to-oversee-other-ai",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "What Does a Misaligned AI Do (or modern in-context scheming capabilities)",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Daniele Pace",
+    "year": 2026,
+    "publishedAt": "2026-12-11",
+    "summary": "A bit less than two years ago, I came across the paper Frontier Models are Capable of In-context Scheming by Apollo Research.",
+    "url": "https://www.lesswrong.com/posts/vaD7veLwicLHdWxBQ/what-does-a-misaligned-ai-do-or-modern-in-context-scheming",
+    "confidence": "Broad",
+    "matchedBy": "evaluation awareness"
   }
 ]

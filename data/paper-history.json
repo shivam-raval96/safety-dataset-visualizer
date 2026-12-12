@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-12",
+    "papers": [
+      {
+        "title": "LLM Obfuscation: Can inference hide training fingerprints captured via power monitoring?",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Simone Gargiulo",
+        "url": "https://www.lesswrong.com/posts/Cmafz3bXBewyCf9ce/llm-obfuscation-can-inference-hide-training-fingerprints"
+      },
+      {
+        "title": "Can AI autonomously build monitors to oversee other AI agents?",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Qiyang Yao",
+        "url": "https://www.lesswrong.com/posts/DzN6SfhcaWvo4d3tn/can-ai-autonomously-build-monitors-to-oversee-other-ai"
+      },
+      {
+        "title": "What Does a Misaligned AI Do (or modern in-context scheming capabilities)",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Daniele Pace",
+        "url": "https://www.lesswrong.com/posts/vaD7veLwicLHdWxBQ/what-does-a-misaligned-ai-do-or-modern-in-context-scheming"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "papers": [
       {
