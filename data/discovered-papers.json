@@ -7812,5 +7812,53 @@
     "url": "https://www.lesswrong.com/posts/vaD7veLwicLHdWxBQ/what-does-a-misaligned-ai-do-or-modern-in-context-scheming",
     "confidence": "Broad",
     "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Yufa Zhou et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-07",
+    "summary": "Verifiers supply rewards, select answers, and filter the data used to train new.",
+    "url": "https://arxiv.org/abs/2612.10167",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Geunbin Yu & Inho Choi",
+    "year": 2026,
+    "publishedAt": "2026-12-07",
+    "summary": "Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across.",
+    "url": "https://arxiv.org/abs/2612.11856",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Alignment: Fake It Until You Make It",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Zvi",
+    "year": 2026,
+    "publishedAt": "2026-12-12",
+    "summary": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their.",
+    "url": "https://www.lesswrong.com/posts/vyf8mjzZnZohMHqzG/alignment-fake-it-until-you-make-it",
+    "confidence": "Broad",
+    "matchedBy": "alignment faking"
+  },
+  {
+    "title": "You Don't Have to Be an AI Doomer to Work on AI Safety",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Yavuz Bakman",
+    "year": 2026,
+    "publishedAt": "2026-12-12",
+    "summary": "When I say I work on AI safety/alignment, people often assume that I believe AI will kill all of.",
+    "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety",
+    "confidence": "Broad",
+    "matchedBy": "AI control"
   }
 ]

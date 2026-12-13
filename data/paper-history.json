@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-13",
+    "papers": [
+      {
+        "title": "What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Yufa Zhou et al.",
+        "url": "https://arxiv.org/abs/2612.10167"
+      },
+      {
+        "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Geunbin Yu & Inho Choi",
+        "url": "https://arxiv.org/abs/2612.11856"
+      },
+      {
+        "title": "Alignment: Fake It Until You Make It",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Zvi",
+        "url": "https://www.lesswrong.com/posts/vyf8mjzZnZohMHqzG/alignment-fake-it-until-you-make-it"
+      },
+      {
+        "title": "You Don't Have to Be an AI Doomer to Work on AI Safety",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Yavuz Bakman",
+        "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "papers": [
       {
