@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-14",
+    "datasets": [
+      {
+        "name": "Sentience Aware Llm Eval",
+        "category": "Values and preferences",
+        "url": "https://github.com/aainagargg/sentience-aware-llm-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Eval Awareness Origin",
+        "category": "Eval awareness",
+        "url": "https://github.com/MisterAndry/eval-awareness-origin",
+        "source": "github.com"
+      },
+      {
+        "name": "Promptshield Promptshield Security Firewall Red Team Benchmark For Llm Apps",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Lekhrajkush/promptshield-PromptShield-Security-Firewall-Red-Team-Benchmark-for-LLM-Apps",
+        "source": "github.com"
+      },
+      {
+        "name": "Bio Llm Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/huoww07/bio-llm-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Local Llm Multi Jury Benchmark",
+        "category": "Bias",
+        "url": "https://github.com/kevintyan/local-llm-multi-jury-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Hallucination Eval",
+        "category": "Deception",
+        "url": "https://github.com/VinitVani/llm-hallucination-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Eval Gate Lab",
+        "category": "Deception",
+        "url": "https://github.com/gdatcu/llm-eval-gate-lab",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "datasets": [
       {

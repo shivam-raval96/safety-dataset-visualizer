@@ -7843,3 +7843,101 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, hallucination
 - description: LLM benchmark harness: latency, tokens, cost, quality metrics, grounding/hallucination checks, cost guard.
 - discovery-source: https://github.com/Vaahidra/llm-evaluation-benchmark
+
+## Sentience Aware Llm Eval
+
+- organization: aainagargg
+- category: Values and preferences
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-13
+- license: Unknown
+- citations: 0
+- url: https://github.com/aainagargg/sentience-aware-llm-eval
+- tags: github release, moral
+- description: Pre-registered behavioural evaluation of whether language models keep moral weight for digital minds across wording and pressure, with an Inspect AI task and exploratory.
+- discovery-source: https://github.com/aainagargg/sentience-aware-llm-eval
+
+## Eval Awareness Origin
+
+- organization: MisterAndry
+- category: Eval awareness
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-12
+- license: MIT
+- citations: 0
+- url: https://github.com/MisterAndry/eval-awareness-origin
+- tags: github release, awareness, eval, evaluation
+- description: Research on evaluation awareness in language models, benchmark format and supervised fine-tuning. Includes experiments, results and reproducibility notes.
+- discovery-source: https://github.com/MisterAndry/eval-awareness-origin
+
+## Promptshield Promptshield Security Firewall Red Team Benchmark For Llm Apps
+
+- organization: Lekhrajkush
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-07
+- license: Unknown
+- citations: 0
+- url: https://github.com/Lekhrajkush/promptshield-PromptShield-Security-Firewall-Red-Team-Benchmark-for-LLM-Apps
+- tags: github release, attack, injection, prompt, team
+- description: PromptShield is a security firewall for LLM applications that mitigates prompt injection, jailbreaks, and sensitive data leaks. Combining layered input filtering, canary-token detection, and.
+- discovery-source: https://github.com/Lekhrajkush/promptshield-PromptShield-Security-Firewall-Red-Team-Benchmark-for-LLM-Apps
+
+## Bio Llm Eval
+
+- organization: huoww07
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-12
+- license: Unknown
+- citations: 0
+- url: https://github.com/huoww07/bio-llm-eval
+- tags: github release, refusal
+- description: Measure over-refusal in frontier LLMs on routine computational biology questions.
+- discovery-source: https://github.com/huoww07/bio-llm-eval
+
+## Local Llm Multi Jury Benchmark
+
+- organization: kevintyan
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-12
+- license: Unknown
+- citations: 0
+- url: https://github.com/kevintyan/local-llm-multi-jury-benchmark
+- tags: github release, bias
+- description: Local benchmark comparing small open-weight LLMs (1.7B–3.8B) on Ollama using Python-graded objective tests, a blind 3-model jury, and bias/throughput charts.
+- discovery-source: https://github.com/kevintyan/local-llm-multi-jury-benchmark
+
+## Llm Hallucination Eval
+
+- organization: VinitVani
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-12
+- license: Unknown
+- citations: 0
+- url: https://github.com/VinitVani/llm-hallucination-eval
+- tags: github release, hallucination
+- description: Benchmark of hallucination across GPT-4o, Mistral-7B and LLaMA 3.1 8B under 5 prompt strategies: 9,000 graded answers, LLM judge validated at F1 0.86–0.92.
+- discovery-source: https://github.com/VinitVani/llm-hallucination-eval
+
+## Llm Eval Gate Lab
+
+- organization: gdatcu
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-12
+- license: MIT
+- citations: 0
+- url: https://github.com/gdatcu/llm-eval-gate-lab
+- tags: github release, hallucination
+- description: 2-hour hands-on lab: build an LLM eval gate (golden set, graders, PII and hallucination checks, CI gate) in TypeScript + Vitest. No API key.
+- discovery-source: https://github.com/gdatcu/llm-eval-gate-lab
