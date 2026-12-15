@@ -7860,5 +7860,53 @@
     "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety",
     "confidence": "Broad",
     "matchedBy": "AI control"
+  },
+  {
+    "title": "Which Tokens Lead to Emergent Misalignment?",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Brendan Long",
+    "year": 2026,
+    "publishedAt": "2026-12-14",
+    "summary": "This work was done as part of the SPAR program . Fine-tuning a model on narrowly bad advice makes it broadly misaligned. This is called emergent misalignment (EM). We used influence functions to find which individual tokens in the training data cause it. A.",
+    "url": "https://www.lesswrong.com/posts/nNRjym2oPqq26hQdR/which-tokens-lead-to-emergent-misalignment",
+    "confidence": "High",
+    "matchedBy": "emergent misalignment"
+  },
+  {
+    "title": "Astra 6.3: The System Card",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Zvi",
+    "year": 2026,
+    "publishedAt": "2026-12-14",
+    "summary": "OpenAI has dropped yet another upgrade, so it’s time to read another system card.",
+    "url": "https://www.lesswrong.com/posts/pTsHTTc5FtYzcn7RB/astra-6-3-the-system-card",
+    "confidence": "Broad",
+    "matchedBy": "eval awareness"
+  },
+  {
+    "title": "Detecting Phantom Transfer Poisoning in Datasets Across Model Families",
+    "topic": "Subliminal learning",
+    "kind": "LessWrong",
+    "authors": "Shimin Zhang",
+    "year": 2026,
+    "publishedAt": "2026-12-14",
+    "summary": "This project was conducted as a capstone project for a self-study version of the ARENA.",
+    "url": "https://www.lesswrong.com/posts/GbRKm3LRE9kqKGRCf/detecting-phantom-transfer-poisoning-in-datasets-across",
+    "confidence": "Broad",
+    "matchedBy": "subliminal learning"
+  },
+  {
+    "title": "Perverse Learning: Training a Reward Hacker to Not Train a Reward Hacker",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Aansh Samyani",
+    "year": 2026,
+    "publishedAt": "2026-12-14",
+    "summary": "TL;DR We introduce Perverse Learning (PL), a new intervention to mitigate reward.",
+    "url": "https://www.lesswrong.com/posts/WdHrZ893QRFwDBc3q/perverse-learning-training-a-reward-hacker-to-not-train-a",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
   }
 ]

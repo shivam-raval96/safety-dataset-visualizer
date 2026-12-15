@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-15",
+    "papers": [
+      {
+        "title": "Which Tokens Lead to Emergent Misalignment?",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Brendan Long",
+        "url": "https://www.lesswrong.com/posts/nNRjym2oPqq26hQdR/which-tokens-lead-to-emergent-misalignment"
+      },
+      {
+        "title": "Astra 6.3: The System Card",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Zvi",
+        "url": "https://www.lesswrong.com/posts/pTsHTTc5FtYzcn7RB/astra-6-3-the-system-card"
+      },
+      {
+        "title": "Detecting Phantom Transfer Poisoning in Datasets Across Model Families",
+        "topic": "Subliminal learning",
+        "kind": "LessWrong",
+        "authors": "Shimin Zhang",
+        "url": "https://www.lesswrong.com/posts/GbRKm3LRE9kqKGRCf/detecting-phantom-transfer-poisoning-in-datasets-across"
+      },
+      {
+        "title": "Perverse Learning: Training a Reward Hacker to Not Train a Reward Hacker",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Aansh Samyani",
+        "url": "https://www.lesswrong.com/posts/WdHrZ893QRFwDBc3q/perverse-learning-training-a-reward-hacker-to-not-train-a"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "papers": [
       {
