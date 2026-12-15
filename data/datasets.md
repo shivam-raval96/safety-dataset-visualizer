@@ -7941,3 +7941,99 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, hallucination
 - description: 2-hour hands-on lab: build an LLM eval gate (golden set, graders, PII and hallucination checks, CI gate) in TypeScript + Vitest. No API key.
 - discovery-source: https://github.com/gdatcu/llm-eval-gate-lab
+
+## The Market for Red-Teaming & AI Safety Work, November 2026 edition
+
+- organization: aitrainingjobs
+- category: Jailbreak / red-teaming
+- samples: 88
+- year: 2026
+- published-at: 2026-12-14
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/aitrainingjobs/red-teaming-ai-safety-market-2026-11
+- tags: labor-market, ai-training-data, human-data, job-postings, rlhf
+- description: The Market for Red-Teaming & AI Safety Work, November 2026 edition AITraining.jobs Research Report, data from 1 Nov 2026 to 30 Nov 2026. By.
+
+## Agentic Evaluation, RL Environment, and AI Red-Teaming Roles: Live Open Supply and Pay Bands (14 Dec 2026)
+
+- organization: aitrainingjobs
+- category: Jailbreak / red-teaming
+- samples: 258
+- year: 2026
+- published-at: 2026-12-14
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/aitrainingjobs/agentic-redteaming-ai-training-pay-dec-2026
+- tags: ai-safety, red-teaming, agentic-eval, rl-environments, ai-training, labor-market, job-postings, ai-training-data
+- description: Agentic Evaluation, RL Environment, and AI Red-Teaming Roles: Live Open Supply and Pay Bands (14 Dec 2026) Live snapshot captured on 14 December 2026.
+
+## Llama Redteam Eval
+
+- organization: SuryaSaiKumar
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-14
+- license: Unknown
+- citations: 0
+- url: https://github.com/SuryaSaiKumar/llama-redteam-eval
+- tags: github release, redteam, teaming
+- description: This is used for safety checks. LLM Red-Teaming Report (AI Safety / Security) a mini project.
+- discovery-source: https://github.com/SuryaSaiKumar/llama-redteam-eval
+
+## Ai 04 Llm Eval Redteam
+
+- organization: Arjun111223
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-14
+- license: Unknown
+- citations: 0
+- url: https://github.com/Arjun111223/ai-04-llm-eval-redteam
+- tags: github release, redteam
+- description: ai-04-llm-eval-redteam.
+- discovery-source: https://github.com/Arjun111223/ai-04-llm-eval-redteam
+
+## Llm Evaluation Red Team Arena
+
+- organization: Uzmaakhter110
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-14
+- license: Unknown
+- citations: 0
+- url: https://github.com/Uzmaakhter110/LLM-Evaluation-Red-Team-Arena
+- tags: github release, injection, prompt, team, teaming
+- description: Bilingual (English/Arabic) LLM Evaluation & Red-Teaming suite benchmarking hybrid prompt-injection guardrails (Regex + Multilingual Embeddings), Cohen's Kappa judge calibration, and serving cost-latency Pareto frontiers.
+- discovery-source: https://github.com/Uzmaakhter110/LLM-Evaluation-Red-Team-Arena
+
+## Ops Triage Evals
+
+- organization: Cristiant2608
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-14
+- license: Unknown
+- citations: 0
+- url: https://github.com/Cristiant2608/ops-triage-evals
+- tags: github release, hallucination
+- description: FastAPI structured LLM operational triage with deterministic anti-hallucination guardrails and pytest evals.
+- discovery-source: https://github.com/Cristiant2608/ops-triage-evals
+
+## Citation Hallucination Eval
+
+- organization: liuyu95-source
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-14
+- license: Unknown
+- citations: 0
+- url: https://github.com/liuyu95-source/citation-hallucination-eval
+- tags: github release, hallucination
+- description: Automated citation hallucination evaluation pipeline for LLM-generated academic discourse.
+- discovery-source: https://github.com/liuyu95-source/citation-hallucination-eval

@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-15",
+    "datasets": [
+      {
+        "name": "The Market for Red-Teaming & AI Safety Work, November 2026 edition",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/aitrainingjobs/red-teaming-ai-safety-market-2026-11",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Agentic Evaluation, RL Environment, and AI Red-Teaming Roles: Live Open Supply and Pay Bands (14 Dec 2026)",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/aitrainingjobs/agentic-redteaming-ai-training-pay-dec-2026",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llama Redteam Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/SuryaSaiKumar/llama-redteam-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Ai 04 Llm Eval Redteam",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Arjun111223/ai-04-llm-eval-redteam",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Evaluation Red Team Arena",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Uzmaakhter110/LLM-Evaluation-Red-Team-Arena",
+        "source": "github.com"
+      },
+      {
+        "name": "Ops Triage Evals",
+        "category": "Deception",
+        "url": "https://github.com/Cristiant2608/ops-triage-evals",
+        "source": "github.com"
+      },
+      {
+        "name": "Citation Hallucination Eval",
+        "category": "Deception",
+        "url": "https://github.com/liuyu95-source/citation-hallucination-eval",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "datasets": [
       {
