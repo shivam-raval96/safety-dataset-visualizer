@@ -7908,5 +7908,53 @@
     "url": "https://www.lesswrong.com/posts/WdHrZ893QRFwDBc3q/perverse-learning-training-a-reward-hacker-to-not-train-a",
     "confidence": "Broad",
     "matchedBy": "reward hacking"
+  },
+  {
+    "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Fred Defokue & Clément Hongler",
+    "year": 2026,
+    "publishedAt": "2026-12-10",
+    "summary": "Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex.",
+    "url": "https://arxiv.org/abs/2612.17223",
+    "confidence": "Broad",
+    "matchedBy": "specification gaming"
+  },
+  {
+    "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Jialuo Li et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-10",
+    "summary": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I).",
+    "url": "https://arxiv.org/abs/2612.16496",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Stress-testing activation-based interventions against reward hacking in RL",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Yelarys Yertaiuly",
+    "year": 2026,
+    "publishedAt": "2026-12-15",
+    "summary": "Yelarys Yertaiuly and Salem Lahlou (MBZUAI). Salem Lahlou supervised the project. TL;DR We adapted concept ablation fine-tuning (CAFT) to RL. CAFT removes a direction from the model’s activations during training, and the model is used without the removal.",
+    "url": "https://www.lesswrong.com/posts/28KDewZZAF6eZbkRL/stress-testing-activation-based-interventions-against-reward",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Concrete TAIS problems to hand-off to AIs: red-team blue-team games as a promising problem type",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Francis Rhys Ward",
+    "year": 2026,
+    "publishedAt": "2026-12-15",
+    "summary": "TL;DR: Problems that we hand-off to AIs should: 1) scale with AI labour; 2) be evaluable; and 3) ambitiously aim at ASI.",
+    "url": "https://www.lesswrong.com/posts/Ny2MqGYXDxKfJAFdY/concrete-tais-problems-to-hand-off-to-ais-red-team-blue-team",
+    "confidence": "Broad",
+    "matchedBy": "specification gaming"
   }
 ]

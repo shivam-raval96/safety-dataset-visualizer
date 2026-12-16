@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-16",
+    "papers": [
+      {
+        "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Fred Defokue & Clément Hongler",
+        "url": "https://arxiv.org/abs/2612.17223"
+      },
+      {
+        "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Jialuo Li et al.",
+        "url": "https://arxiv.org/abs/2612.16496"
+      },
+      {
+        "title": "Stress-testing activation-based interventions against reward hacking in RL",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Yelarys Yertaiuly",
+        "url": "https://www.lesswrong.com/posts/28KDewZZAF6eZbkRL/stress-testing-activation-based-interventions-against-reward"
+      },
+      {
+        "title": "Concrete TAIS problems to hand-off to AIs: red-team blue-team games as a promising problem type",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Francis Rhys Ward",
+        "url": "https://www.lesswrong.com/posts/Ny2MqGYXDxKfJAFdY/concrete-tais-problems-to-hand-off-to-ais-red-team-blue-team"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "papers": [
       {
