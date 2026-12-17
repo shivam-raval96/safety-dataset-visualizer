@@ -7956,5 +7956,101 @@
     "url": "https://www.lesswrong.com/posts/Ny2MqGYXDxKfJAFdY/concrete-tais-problems-to-hand-off-to-ais-red-team-blue-team",
     "confidence": "Broad",
     "matchedBy": "specification gaming"
+  },
+  {
+    "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
+    "topic": "Eval awareness",
+    "kind": "Paper",
+    "authors": "Vatsalya Soni et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-10",
+    "summary": "Large language models (LLMs) are routinely evaluated for safety and alignment, yet these evaluations may themselves influence the behavior they are intended to.",
+    "url": "https://arxiv.org/abs/2612.16786",
+    "confidence": "Broad",
+    "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "Attack Selection In AI Control Evals: Research Notes & Insights",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Tobias Moser",
+    "year": 2026,
+    "publishedAt": "2026-12-16",
+    "summary": "TLDR In this research project, we: Replicate earlier research and demonstrate that attack selection meaningfully lowers the safety of blue-team protocols in both Bash Arena and Linux.",
+    "url": "https://www.lesswrong.com/posts/2ARtvJMjg73RFne6L/attack-selection-in-ai-control-evals-research-notes-and",
+    "confidence": "High",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Pretraining's Role in Reward Hacking Is Underappreciated",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "humboldt123",
+    "year": 2026,
+    "publishedAt": "2026-12-16",
+    "summary": "[Epistemic status: speculative framing.] tl;dr: I suspect pretraining has a lot to do with which generalizations are cheap for RL to.",
+    "url": "https://www.lesswrong.com/posts/kcqoSQ6LXBEnZK5T7/pretraining-s-role-in-reward-hacking-is-underappreciated",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "[Linkpost] An assessment of MiniMax M4’s safety and alignment",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Nikil Ravi",
+    "year": 2026,
+    "publishedAt": "2026-12-16",
+    "summary": "[Disclosure: I’m at Vals AI and co-authored the linked report with Anthony.",
+    "url": "https://www.lesswrong.com/posts/chvsxtTEtQvy2qdX6/linkpost-an-assessment-of-minimax-m4-s-safety-and-alignment",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Building a taxonomy around the “RL fried” personality in models",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Neil Shah",
+    "year": 2026,
+    "publishedAt": "2026-12-16",
+    "summary": "TLDR Task gaming is when a model cheats on a task during inference. It is often reported as “reward hacking”, which also describes the model learning to exploit a misspecified reward during training. A single score also hides why a model gamed the task. We.",
+    "url": "https://www.lesswrong.com/posts/pk3EFL7Bc2ggatzzR/building-a-taxonomy-around-the-rl-fried-personality-in",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "How Human Coordination in Adversarial Digital Environments Could Inform Multi-Agent System Design",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Justine Humenansky",
+    "year": 2026,
+    "publishedAt": "2026-12-16",
+    "summary": "Views are my own. Following the Hugging Face incident , attention is turning towards multi-agent systems (aka swarms) that allocate shared resources amongst themselves and make decisions collectively. These systems are expected to grow in importance. Séb.",
+    "url": "https://www.lesswrong.com/posts/exXESodSGqxbDjGke/how-human-coordination-in-adversarial-digital-environments",
+    "confidence": "Broad",
+    "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "Trying to review AI safety-related posts and their impact",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "StanislavKrym",
+    "year": 2026,
+    "publishedAt": "2026-12-16",
+    "summary": "Reviews should provide information that help evaluate a post What does this post add to the.",
+    "url": "https://www.lesswrong.com/posts/NcCuyFQiLqDC3JDss/trying-to-review-ai-safety-related-posts-and-their-impact",
+    "confidence": "Broad",
+    "matchedBy": "emergent misalignment"
+  },
+  {
+    "title": "What's in \"a science of x\"?",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "David Africa",
+    "year": 2026,
+    "publishedAt": "2026-12-16",
+    "summary": "Sometimes, you'll see something with a title like “We need a science of X” or “Towards a science of.",
+    "url": "https://www.lesswrong.com/posts/Gg27z8JagAgByHHux/what-s-in-a-science-of-x",
+    "confidence": "Broad",
+    "matchedBy": "model organisms of misalignment"
   }
 ]

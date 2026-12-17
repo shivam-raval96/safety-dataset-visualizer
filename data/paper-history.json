@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-17",
+    "papers": [
+      {
+        "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
+        "topic": "Eval awareness",
+        "kind": "Paper",
+        "authors": "Vatsalya Soni et al.",
+        "url": "https://arxiv.org/abs/2612.16786"
+      },
+      {
+        "title": "Attack Selection In AI Control Evals: Research Notes & Insights",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Tobias Moser",
+        "url": "https://www.lesswrong.com/posts/2ARtvJMjg73RFne6L/attack-selection-in-ai-control-evals-research-notes-and"
+      },
+      {
+        "title": "Pretraining's Role in Reward Hacking Is Underappreciated",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "humboldt123",
+        "url": "https://www.lesswrong.com/posts/kcqoSQ6LXBEnZK5T7/pretraining-s-role-in-reward-hacking-is-underappreciated"
+      },
+      {
+        "title": "[Linkpost] An assessment of MiniMax M4’s safety and alignment",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Nikil Ravi",
+        "url": "https://www.lesswrong.com/posts/chvsxtTEtQvy2qdX6/linkpost-an-assessment-of-minimax-m4-s-safety-and-alignment"
+      },
+      {
+        "title": "Building a taxonomy around the “RL fried” personality in models",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Neil Shah",
+        "url": "https://www.lesswrong.com/posts/pk3EFL7Bc2ggatzzR/building-a-taxonomy-around-the-rl-fried-personality-in"
+      },
+      {
+        "title": "How Human Coordination in Adversarial Digital Environments Could Inform Multi-Agent System Design",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Justine Humenansky",
+        "url": "https://www.lesswrong.com/posts/exXESodSGqxbDjGke/how-human-coordination-in-adversarial-digital-environments"
+      },
+      {
+        "title": "Trying to review AI safety-related posts and their impact",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "StanislavKrym",
+        "url": "https://www.lesswrong.com/posts/NcCuyFQiLqDC3JDss/trying-to-review-ai-safety-related-posts-and-their-impact"
+      },
+      {
+        "title": "What's in \"a science of x\"?",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "David Africa",
+        "url": "https://www.lesswrong.com/posts/Gg27z8JagAgByHHux/what-s-in-a-science-of-x"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "papers": [
       {
