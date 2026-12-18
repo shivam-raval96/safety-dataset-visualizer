@@ -8052,5 +8052,101 @@
     "url": "https://www.lesswrong.com/posts/Gg27z8JagAgByHHux/what-s-in-a-science-of-x",
     "confidence": "Broad",
     "matchedBy": "model organisms of misalignment"
+  },
+  {
+    "title": "Economic impact of LLM actors with secret loyalties",
+    "topic": "Secret loyalties",
+    "kind": "LessWrong",
+    "authors": "shreshtha modi",
+    "year": 2026,
+    "publishedAt": "2026-12-17",
+    "summary": "Secret loyalties in LLMs are defined as a model acting covertly to advance the agenda for a specific ideology, principal or a.",
+    "url": "https://www.lesswrong.com/posts/ei9tiBZvSdGXuogRg/economic-impact-of-llm-actors-with-secret-loyalties",
+    "confidence": "High",
+    "matchedBy": "secret loyalties"
+  },
+  {
+    "title": "Interventions to reduce reward hacking: promises help, deals don't",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Mark Keavney",
+    "year": 2026,
+    "publishedAt": "2026-12-17",
+    "summary": "Summary To test whether deals and other interventions could reduce reward hacking, I ran eight models (o3, GPT-5.6 Sol, Gemini 3.1 Pro, Grok 4.7, Claude Opus 5.5, DeepSeek V4 Pro, Kimi K3.1 Pro, and GLM-5.3) across two experiments through four evals that.",
+    "url": "https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "AI safety needs structured evidence",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Pranjal Garg",
+    "year": 2026,
+    "publishedAt": "2026-12-17",
+    "summary": "Why I am writing this I think looking at the big picture is a pivotal stepping stone for anyone new to a.",
+    "url": "https://www.lesswrong.com/posts/xEWSmAuvvmKhAnp8d/ai-safety-needs-structured-evidence",
+    "confidence": "Medium",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Chains of Unintelligible Thought",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "ari karchmer",
+    "year": 2026,
+    "publishedAt": "2026-12-17",
+    "summary": "This post is based on the manuscript \" Chains of Unintelligible Thought: Cryptographic Foundations and Agentic.",
+    "url": "https://www.lesswrong.com/posts/HhjCLD7ysehBXcAeB/chains-of-unintelligible-thought",
+    "confidence": "Medium",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Matthew Khoriaty",
+    "year": 2026,
+    "publishedAt": "2026-12-17",
+    "summary": "TLDR Advantage hacking [1] . Group-relative reinforcement learning (RL) algorithms (e.g., GRPO, RLOO) score each rollout (attempt) based on its relative performance to the other rollouts of its group (its “siblings”). This difference in performance between a.",
+    "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "AI #199: Lighting a Fire",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Zvi",
+    "year": 2026,
+    "publishedAt": "2026-12-17",
+    "summary": "The pace of AI developments continues to accelerate. In addition to my work finding a Chief of Staff, I am once again stepping up my attempts at triage across the board, dropping or greatly reducing coverage for things that are insufficiently newsworthy. What.",
+    "url": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire",
+    "confidence": "Broad",
+    "matchedBy": "alignment faking"
+  },
+  {
+    "title": "NN questions I'd love to see formalised",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Yair Halberstadt",
+    "year": 2026,
+    "publishedAt": "2026-12-17",
+    "summary": "With superhuman mathematical provers now available, solving a (practically solvable) mathematical question may be as easy as formalising.",
+    "url": "https://www.lesswrong.com/posts/y67YdNLh9okQAwAXh/nn-questions-i-d-love-to-see-formalised",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Axel Højmark",
+    "year": 2026,
+    "publishedAt": "2026-12-17",
+    "summary": "TL;DR: We reinforce update-aware reasoning in GLM-5.3, using only \"friendly\" examples where the model argues for taking the aligned action.",
+    "url": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize",
+    "confidence": "Broad",
+    "matchedBy": "alignment faking"
   }
 ]

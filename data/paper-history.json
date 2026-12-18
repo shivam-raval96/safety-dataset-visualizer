@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-18",
+    "papers": [
+      {
+        "title": "Economic impact of LLM actors with secret loyalties",
+        "topic": "Secret loyalties",
+        "kind": "LessWrong",
+        "authors": "shreshtha modi",
+        "url": "https://www.lesswrong.com/posts/ei9tiBZvSdGXuogRg/economic-impact-of-llm-actors-with-secret-loyalties"
+      },
+      {
+        "title": "Interventions to reduce reward hacking: promises help, deals don't",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Mark Keavney",
+        "url": "https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals"
+      },
+      {
+        "title": "AI safety needs structured evidence",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Pranjal Garg",
+        "url": "https://www.lesswrong.com/posts/xEWSmAuvvmKhAnp8d/ai-safety-needs-structured-evidence"
+      },
+      {
+        "title": "Chains of Unintelligible Thought",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "ari karchmer",
+        "url": "https://www.lesswrong.com/posts/HhjCLD7ysehBXcAeB/chains-of-unintelligible-thought"
+      },
+      {
+        "title": "Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Matthew Khoriaty",
+        "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage"
+      },
+      {
+        "title": "AI #199: Lighting a Fire",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Zvi",
+        "url": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire"
+      },
+      {
+        "title": "NN questions I'd love to see formalised",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Yair Halberstadt",
+        "url": "https://www.lesswrong.com/posts/y67YdNLh9okQAwAXh/nn-questions-i-d-love-to-see-formalised"
+      },
+      {
+        "title": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Axel Højmark",
+        "url": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "papers": [
       {
