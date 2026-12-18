@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-18",
+    "datasets": [
+      {
+        "name": "LLM Prompt Injection & Adversarial Jailbreak Benchmarks Dataset",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/everyinfra/llm-prompt-injection-malignant-dataset",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Prompt Injection Malignant Dataset",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/everyinfra/llm-prompt-injection-malignant-dataset",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Redteam Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/jaduah/llm-redteam-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Rag Evals Harness",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/folfer/rag-evals-harness",
+        "source": "github.com"
+      },
+      {
+        "name": "Docvault Evals",
+        "category": "Bias",
+        "url": "https://github.com/mobinghaderin/DocVault-Evals",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm As Judge Evaluation Pipeline",
+        "category": "Bias",
+        "url": "https://github.com/balaiah-tarun/llm-as-judge-evaluation-pipeline",
+        "source": "github.com"
+      },
+      {
+        "name": "Agent Benchmark Task Kit",
+        "category": "Bias",
+        "url": "https://github.com/emmaweb360/agent-benchmark-task-kit",
+        "source": "github.com"
+      },
+      {
+        "name": "Do LLMs Really Know What They Don't Know? (FA / AH / UH data)",
+        "category": "Deception",
+        "url": "https://huggingface.co/datasets/chiseng-cheang/knowledge-recall-vs-truthfulness",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Eval Harness",
+        "category": "Deception",
+        "url": "https://github.com/RoyButt/llm-eval-harness",
+        "source": "github.com"
+      },
+      {
+        "name": "Mars V Attack Selection",
+        "category": "Agentic",
+        "url": "https://github.com/tmoser12/mars-v-attack-selection",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "datasets": [
       {

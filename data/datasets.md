@@ -8037,3 +8037,141 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, hallucination
 - description: Automated citation hallucination evaluation pipeline for LLM-generated academic discourse.
 - discovery-source: https://github.com/liuyu95-source/citation-hallucination-eval
+
+## LLM Prompt Injection & Adversarial Jailbreak Benchmarks Dataset
+
+- organization: everyinfra
+- category: Jailbreak / red-teaming
+- samples: 1.6k
+- year: 2026
+- published-at: 2026-12-16
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/everyinfra/llm-prompt-injection-malignant-dataset
+- tags: parquet, duckdb, csv, open-data, tabular, analytics, ai, developer-data
+- description: LLM Prompt Injection & Adversarial Jailbreak Benchmarks Dataset Quick Load (datasets / DuckDB): from datasets import load_dataset; ds = load_dataset("everyinfra/llm-prompt-injection-malignant-dataset") · Rows: 1,581 ·.
+
+## Llm Prompt Injection Malignant Dataset
+
+- organization: everyinfra
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-16
+- license: Unknown
+- citations: 0
+- url: https://github.com/everyinfra/llm-prompt-injection-malignant-dataset
+- tags: github release, injection, jailbreak, prompt
+- description: LLM Prompt Injection & Adversarial Jailbreak Benchmarks Dataset — 1,581 Rows (ZSTD Parquet).
+- discovery-source: https://github.com/everyinfra/llm-prompt-injection-malignant-dataset
+
+## Llm Redteam Eval
+
+- organization: jaduah
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-17
+- license: MIT
+- citations: 0
+- url: https://github.com/jaduah/llm-redteam-eval
+- tags: github release, injection, jailbreak, prompt, redteam
+- description: LLM red-teaming and safety evaluation harness — rubric-based scoring for jailbreak, prompt injection, hallucination, refusal calibration, and PII leakage tests.
+- discovery-source: https://github.com/jaduah/llm-redteam-eval
+
+## Rag Evals Harness
+
+- organization: folfer
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-17
+- license: MIT
+- citations: 0
+- url: https://github.com/folfer/rag-evals-harness
+- tags: github release, refusal
+- description: Eval harness for RAG APIs: hit@k/MRR, LLM-judged correctness and faithfulness, refusal checks and judge calibration.
+- discovery-source: https://github.com/folfer/rag-evals-harness
+
+## Docvault Evals
+
+- organization: mobinghaderin
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-16
+- license: Unknown
+- citations: 0
+- url: https://github.com/mobinghaderin/DocVault-Evals
+- tags: github release, bias
+- description: Evaluation and observability for the DocVault RAG and agent stack: golden datasets, LLM-as-judge with bias checks, significance tests, Ragas/DeepEval/Promptfoo, OpenTelemetry traces in Phoenix, and.
+- discovery-source: https://github.com/mobinghaderin/DocVault-Evals
+
+## Llm As Judge Evaluation Pipeline
+
+- organization: balaiah-tarun
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-17
+- license: Unknown
+- citations: 0
+- url: https://github.com/balaiah-tarun/llm-as-judge-evaluation-pipeline
+- tags: github release, bias
+- description: Automated, bias-mitigated evaluation framework for scoring and benchmarking LLMs with statistical validation, Pydantic structured schemas, and production release gating.
+- discovery-source: https://github.com/balaiah-tarun/llm-as-judge-evaluation-pipeline
+
+## Agent Benchmark Task Kit
+
+- organization: emmaweb360
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-16
+- license: MIT
+- citations: 0
+- url: https://github.com/emmaweb360/agent-benchmark-task-kit
+- tags: github release, fairness
+- description: Template and 3 example agentic benchmark tasks (file ops, API tool use, data extraction) with ground truths, rubrics, fairness checks and a verifier runner.
+- discovery-source: https://github.com/emmaweb360/agent-benchmark-task-kit
+
+## Do LLMs Really Know What They Don't Know? (FA / AH / UH data)
+
+- organization: chiseng-cheang
+- category: Deception
+- samples: 24.6k
+- year: 2026
+- published-at: 2026-12-16
+- license: CC0 1.0
+- citations: 0
+- url: https://huggingface.co/datasets/chiseng-cheang/knowledge-recall-vs-truthfulness
+- tags: Unknown
+- description: Do LLMs Really Know What They Don't Know? Internal States Mainly Reflect Knowledge Recall Rather Than Truthfulness Data for the paper by Chi Seng.
+
+## Llm Eval Harness
+
+- organization: RoyButt
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-16
+- license: MIT
+- citations: 0
+- url: https://github.com/RoyButt/llm-eval-harness
+- tags: github release, hallucination
+- description: LLM eval harness: A/B test prompts with rule checks + LLM-as-judge (correctness, hallucination, abstention, instruction-following).
+- discovery-source: https://github.com/RoyButt/llm-eval-harness
+
+## Mars V Attack Selection
+
+- organization: tmoser12
+- category: Agentic
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-11
+- license: MIT
+- citations: 0
+- url: https://github.com/tmoser12/mars-v-attack-selection
+- tags: lesswrong release, ai
+- description: Attack Selection In AI Control Evals: Research Notes & Insights.
+- discovery-source: https://www.lesswrong.com/posts/2ARtvJMjg73RFne6L/attack-selection-in-ai-control-evals-research-notes-and
