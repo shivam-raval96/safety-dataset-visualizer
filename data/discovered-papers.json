@@ -8148,5 +8148,65 @@
     "url": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize",
     "confidence": "Broad",
     "matchedBy": "alignment faking"
+  },
+  {
+    "title": "Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Jiahao Cui & Wei Wang",
+    "year": 2026,
+    "publishedAt": "2026-12-13",
+    "summary": "Reinforcement learning with verifiable rewards (RLVR) improves reasoning models by optimizing an automatic verifier, but the policy may learn wrong answers the verifier accepts while the reward keeps.",
+    "url": "https://arxiv.org/abs/2612.20932",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Linas Nasvytis et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-13",
+    "summary": "Language models can learn from their own experience using reward signals, but reward alone does not reveal what strategies a model has learned: it may acquire exploits alongside useful.",
+    "url": "https://arxiv.org/abs/2612.20352",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Control evals are pretty cursed",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Charlie Griffin",
+    "year": 2026,
+    "publishedAt": "2026-12-18",
+    "summary": "This post was written in my own time and does not necessarily reflect the views of my.",
+    "url": "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
+    "confidence": "Medium",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Open-sourcing replications of 12 system card alignment evaluations",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Lawrence Feng",
+    "year": 2026,
+    "publishedAt": "2026-12-18",
+    "summary": "Research done as part of the Anthropic Fellows Program. Evaluations and data: safety-research/open_prosaic_evals Interactive website recommended! We’re sharing 12 model evaluations that cover a variety of prosaic misbehavior: dishonesty, deception.",
+    "url": "https://www.lesswrong.com/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
+    "confidence": "Broad",
+    "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Cam",
+    "year": 2026,
+    "publishedAt": "2026-12-18",
+    "summary": "Last week, Anthropic released their blog post titled Pretraining Data Can Play a Large Role in Misalignment.",
+    "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in",
+    "confidence": "Broad",
+    "matchedBy": "alignment faking"
   }
 ]

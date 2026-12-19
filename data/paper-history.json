@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-19",
+    "papers": [
+      {
+        "title": "Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Jiahao Cui & Wei Wang",
+        "url": "https://arxiv.org/abs/2612.20932"
+      },
+      {
+        "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Linas Nasvytis et al.",
+        "url": "https://arxiv.org/abs/2612.20352"
+      },
+      {
+        "title": "Control evals are pretty cursed",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Charlie Griffin",
+        "url": "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+      },
+      {
+        "title": "Open-sourcing replications of 12 system card alignment evaluations",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Lawrence Feng",
+        "url": "https://www.lesswrong.com/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
+      },
+      {
+        "title": "Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Cam",
+        "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "papers": [
       {
