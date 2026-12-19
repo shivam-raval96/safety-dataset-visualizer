@@ -8175,3 +8175,58 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: lesswrong release, ai
 - description: Attack Selection In AI Control Evals: Research Notes & Insights.
 - discovery-source: https://www.lesswrong.com/posts/2ARtvJMjg73RFne6L/attack-selection-in-ai-control-evals-research-notes-and
+
+## Agent Eval Lab
+
+- organization: stevedeine
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-18
+- license: Unknown
+- citations: 0
+- url: https://github.com/stevedeine/agent-eval-lab
+- tags: github release, teaming
+- description: Building, evaluating and red-teaming a small AI agent.
+- discovery-source: https://github.com/stevedeine/agent-eval-lab
+
+## Rag Knowledge Assistant Evals
+
+- organization: zubair0153715
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-18
+- license: Unknown
+- citations: 0
+- url: https://github.com/zubair0153715/rag-knowledge-assistant-evals
+- tags: github release, refusal
+- description: RAG knowledge assistant with citations and a measured 50-question eval: 44/50, citation correctness 32/32, refusal correctness 12/15. BM25 lexical retrieval, extractive answers, no LLM.
+- discovery-source: https://github.com/zubair0153715/rag-knowledge-assistant-evals
+
+## Mizan bias benchmark
+
+- organization: techforpalestine
+- category: Bias
+- samples: 47.8k
+- year: 2026
+- published-at: 2026-12-18
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/techforpalestine/mizan-bias-benchmark
+- tags: bias, llm-evaluation, israel, palestine, impartiality
+- description: Mizan bias benchmark: prompts and answers Mizan is a Tech for Palestine project that tests AI models for bias and impartiality on Israel and.
+
+## Ai Arena Eval Workbench
+
+- organization: Lyx-maker6
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-18
+- license: Unknown
+- citations: 0
+- url: https://github.com/Lyx-maker6/ai-arena-eval-workbench
+- tags: github release, discrimination
+- description: AI Arena: an interactive, evidence-driven workbench for LLM writing evaluation, stylometric analysis, discrimination, and rule-execution auditing.
+- discovery-source: https://github.com/Lyx-maker6/ai-arena-eval-workbench

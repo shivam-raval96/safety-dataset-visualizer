@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-19",
+    "datasets": [
+      {
+        "name": "Agent Eval Lab",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/stevedeine/agent-eval-lab",
+        "source": "github.com"
+      },
+      {
+        "name": "Rag Knowledge Assistant Evals",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/zubair0153715/rag-knowledge-assistant-evals",
+        "source": "github.com"
+      },
+      {
+        "name": "Mizan bias benchmark",
+        "category": "Bias",
+        "url": "https://huggingface.co/datasets/techforpalestine/mizan-bias-benchmark",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Ai Arena Eval Workbench",
+        "category": "Bias",
+        "url": "https://github.com/Lyx-maker6/ai-arena-eval-workbench",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "datasets": [
       {
