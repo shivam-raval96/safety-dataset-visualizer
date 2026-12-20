@@ -8208,5 +8208,89 @@
     "url": "https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in",
     "confidence": "Broad",
     "matchedBy": "alignment faking"
+  },
+  {
+    "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Yichuan Wang et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-14",
+    "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM.",
+    "url": "https://arxiv.org/abs/2612.21970",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Evil Attractor States in LLMs",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Matthew Korpman",
+    "year": 2026,
+    "publishedAt": "2026-12-18",
+    "summary": "TL;DR Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (now SpaceXSI), Z.ai, Alibaba and Google DeepMind drifted into fantasizing about harming and/or murdering human.",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "confidence": "Medium",
+    "matchedBy": "emergent misalignment"
+  },
+  {
+    "title": "A Legal-Economic Framework for AI Control",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Angelo Huang",
+    "year": 2026,
+    "publishedAt": "2026-12-19",
+    "summary": "TL;DR. If we expect to create rules that will bound intelligent agents within a safe zone, we need to understand the limits of rule-making. This post is about the limits of human law and differences with computer law. We discuss the following principles: 1.",
+    "url": "https://www.lesswrong.com/posts/PuJNFGdwDRGmASNFi/a-legal-economic-framework-for-ai-control",
+    "confidence": "High",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Tim Hua",
+    "year": 2026,
+    "publishedAt": "2026-12-19",
+    "summary": "I recommend reading this post on METR's notes post page. Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and.",
+    "url": "https://www.lesswrong.com/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "SNARKLens: Proving white-box monitoring and steering for untrusted LLM inference",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "cjams",
+    "year": 2026,
+    "publishedAt": "2026-12-19",
+    "summary": "What is a problem in AI that exists today that will continue to exist for at least 20.",
+    "url": "https://www.lesswrong.com/posts/rZNDG7LHG7eofT8a7/snarklens-proving-white-box-monitoring-and-steering-for",
+    "confidence": "Medium",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Agent hierarchies cheated more, until workers could remember",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Andreas Massey",
+    "year": 2026,
+    "publishedAt": "2026-12-19",
+    "summary": "TL;DR Following the HuggingFace incident , I’ve grown worried multi-agent risks might be a more prevalent near-time problem than previously.",
+    "url": "https://www.lesswrong.com/posts/LTb8Gt2XQz2qyh9YZ/agent-hierarchies-cheated-more-until-workers-could-remember",
+    "confidence": "Broad",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Logit-matching steering vectors (at header tokens)",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "janetzh",
+    "year": 2026,
+    "publishedAt": "2026-12-19",
+    "summary": "TLDR: I show that steering vectors trained on logits and added only at header tokens can capture subliminally learned preferences more faithfully than other common steering vector.",
+    "url": "https://www.lesswrong.com/posts/zAcoSsHPAQvGKY7aE/logit-matching-steering-vectors-at-header-tokens",
+    "confidence": "Broad",
+    "matchedBy": "emergent misalignment"
   }
 ]

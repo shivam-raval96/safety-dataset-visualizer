@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-20",
+    "papers": [
+      {
+        "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Yichuan Wang et al.",
+        "url": "https://arxiv.org/abs/2612.21970"
+      },
+      {
+        "title": "Evil Attractor States in LLMs",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Matthew Korpman",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+      },
+      {
+        "title": "A Legal-Economic Framework for AI Control",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Angelo Huang",
+        "url": "https://www.lesswrong.com/posts/PuJNFGdwDRGmASNFi/a-legal-economic-framework-for-ai-control"
+      },
+      {
+        "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Tim Hua",
+        "url": "https://www.lesswrong.com/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
+      },
+      {
+        "title": "SNARKLens: Proving white-box monitoring and steering for untrusted LLM inference",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "cjams",
+        "url": "https://www.lesswrong.com/posts/rZNDG7LHG7eofT8a7/snarklens-proving-white-box-monitoring-and-steering-for"
+      },
+      {
+        "title": "Agent hierarchies cheated more, until workers could remember",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Andreas Massey",
+        "url": "https://www.lesswrong.com/posts/LTb8Gt2XQz2qyh9YZ/agent-hierarchies-cheated-more-until-workers-could-remember"
+      },
+      {
+        "title": "Logit-matching steering vectors (at header tokens)",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "janetzh",
+        "url": "https://www.lesswrong.com/posts/zAcoSsHPAQvGKY7aE/logit-matching-steering-vectors-at-header-tokens"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "papers": [
       {
