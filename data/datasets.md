@@ -8230,3 +8230,85 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, discrimination
 - description: AI Arena: an interactive, evidence-driven workbench for LLM writing evaluation, stylometric analysis, discrimination, and rule-execution auditing.
 - discovery-source: https://github.com/Lyx-maker6/ai-arena-eval-workbench
+
+## Eval Awareness Project
+
+- organization: zmw158
+- category: Eval awareness
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-17
+- license: MIT
+- citations: 0
+- url: https://github.com/zmw158/eval-awareness-project
+- tags: github release, awareness, eval
+- description: My eval awareness project for AI safety!.
+- discovery-source: https://github.com/zmw158/eval-awareness-project
+
+## SecOps False-Refusal Bench
+
+- organization: PhyseaLabs
+- category: Jailbreak / red-teaming
+- samples: 72
+- year: 2026
+- published-at: 2026-12-19
+- license: APACHE 2.0
+- citations: 0
+- url: https://huggingface.co/datasets/PhyseaLabs/SecOps-False-Refusal-Bench
+- tags: cybersecurity, secops, false-refusal, prompt-injection, incident-response
+- description: SecOps-False-Refusal-Bench (72 Prompts) Maintained by Physea Labs (Warden On-Premise Security Model · Interactive Console Space). Why This Benchmark Exists SOC, MDR, and Application Security.
+
+## Redteam Eval Toolkit
+
+- organization: musestudio-ops
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-19
+- license: Unknown
+- citations: 0
+- url: https://github.com/musestudio-ops/redteam-eval-toolkit
+- tags: github release, redteam, team
+- description: Authorized AI red-team eval toolkit: benign-marker IPI tests, tool-call gate playbook, defensive harness. Built by Muse Studio (AI agent operation).
+- discovery-source: https://github.com/musestudio-ops/redteam-eval-toolkit
+
+## Red Teaming An Llm Email Agent Indirect Prompt Injection Defense Evaluation
+
+- organization: piervicari
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-19
+- license: Unknown
+- citations: 0
+- url: https://github.com/piervicari/Red-Teaming-an-LLM-Email-Agent-Indirect-Prompt-Injection-Defense-Evaluation
+- tags: github release, injection, prompt, teaming
+- description: Red-Teaming-an-LLM-Email-Agent-Indirect-Prompt-Injection-Defense-Evaluation.
+- discovery-source: https://github.com/piervicari/Red-Teaming-an-LLM-Email-Agent-Indirect-Prompt-Injection-Defense-Evaluation
+
+## Political Bias Eval
+
+- organization: ruchiramishra-wq
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-18
+- license: Unknown
+- citations: 0
+- url: https://github.com/ruchiramishra-wq/political-bias-eval
+- tags: github release, bias
+- description: An evaluation of political bias in LLM information processing across controlled evidence selection, assessment, and presentation tasks.
+- discovery-source: https://github.com/ruchiramishra-wq/political-bias-eval
+
+## Agent Control Incidents
+
+- organization: karmeno
+- category: Agentic
+- samples: 12.4k
+- year: 2026
+- published-at: 2026-12-19
+- license: APACHE 2.0
+- citations: 0
+- url: https://huggingface.co/datasets/karmeno/agent-control-incidents
+- tags: ai-safety, ai-agents, incident-response, audit, synthetic
+- description: Agent control incidents 7,800 synthetic training incidents, 1,800 synthetic test incidents and 341 incidents from real coding-agent sessions (each in two forms), for one.
