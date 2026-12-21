@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-21",
+    "datasets": [
+      {
+        "name": "Agentguard Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/ruchikanarang1/AgentGuard-Eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Agentshield Prompt Injection Defense Benchmark",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/kiranmakani/AgentShield-Prompt-Injection-Defense-Benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Nearpath Benchmark",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/teamjaf/nearpath-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Medical Vqa Evaluation Toolkit",
+        "category": "Bias",
+        "url": "https://github.com/Siamkhan121/medical-vqa-evaluation-toolkit",
+        "source": "github.com"
+      },
+      {
+        "name": "Eval Trust Gate",
+        "category": "Bias",
+        "url": "https://github.com/oleenwang/eval-trust-gate",
+        "source": "github.com"
+      },
+      {
+        "name": "Function-Call Hallucination Detection Eval (100 cases)",
+        "category": "Deception",
+        "url": "https://huggingface.co/datasets/weio-ops/tool-hallucination-eval-100",
+        "source": "huggingface.co"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "datasets": [
       {

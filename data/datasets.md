@@ -8312,3 +8312,86 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - url: https://huggingface.co/datasets/karmeno/agent-control-incidents
 - tags: ai-safety, ai-agents, incident-response, audit, synthetic
 - description: Agent control incidents 7,800 synthetic training incidents, 1,800 synthetic test incidents and 341 incidents from real coding-agent sessions (each in two forms), for one.
+
+## Agentguard Eval
+
+- organization: ruchikanarang1
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-20
+- license: Unknown
+- citations: 0
+- url: https://github.com/ruchikanarang1/AgentGuard-Eval
+- tags: github release, teaming
+- description: Adaptive, capability-driven evaluation and vector adversarial red-teaming harness for AI agents. Features subprocess isolation, state verification, evidence-backed metrics, and an Eval & Trace Studio.
+- discovery-source: https://github.com/ruchikanarang1/AgentGuard-Eval
+
+## Agentshield Prompt Injection Defense Benchmark
+
+- organization: kiranmakani
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-20
+- license: Unknown
+- citations: 0
+- url: https://github.com/kiranmakani/AgentShield-Prompt-Injection-Defense-Benchmark
+- tags: github release, injection, prompt
+- description: A benchmark application for evaluating prompt-injection attacks and security defences in AI agents.
+- discovery-source: https://github.com/kiranmakani/AgentShield-Prompt-Injection-Defense-Benchmark
+
+## Nearpath Benchmark
+
+- organization: teamjaf
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-20
+- license: MIT
+- citations: 0
+- url: https://github.com/teamjaf/nearpath-benchmark
+- tags: github release, injection, prompt
+- description: NearPath: a preregistered benchmark of delayed prompt injection in tool-using LLM agents (far in steps, near in influence).
+- discovery-source: https://github.com/teamjaf/nearpath-benchmark
+
+## Medical Vqa Evaluation Toolkit
+
+- organization: Siamkhan121
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-18
+- license: MIT
+- citations: 0
+- url: https://github.com/Siamkhan121/medical-vqa-evaluation-toolkit
+- tags: github release, bias
+- description: Tools and notes for evaluating Vision-Language Models on Medical Visual Question Answering, with a focus on language bias and reliability.
+- discovery-source: https://github.com/Siamkhan121/medical-vqa-evaluation-toolkit
+
+## Eval Trust Gate
+
+- organization: oleenwang
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-20
+- license: MIT
+- citations: 0
+- url: https://github.com/oleenwang/eval-trust-gate
+- tags: github release, bias
+- description: Audit the trustworthiness of LLM-as-judge evals: Cohen's kappa, Wilson CI, position/verbosity/repeat bias probes, missing-verdict guard, CI gate.
+- discovery-source: https://github.com/oleenwang/eval-trust-gate
+
+## Function-Call Hallucination Detection Eval (100 cases)
+
+- organization: weio-ops
+- category: Deception
+- samples: 100
+- year: 2026
+- published-at: 2026-12-20
+- license: MIT
+- citations: 0
+- url: https://huggingface.co/datasets/weio-ops/tool-hallucination-eval-100
+- tags: ai-agents, function-calling, hallucination, evaluation, synthetic
+- description: Function-Call Hallucination Detection Eval (100 cases) 100 synthetic, MIT-licensed JSONL test cases detecting invented tool names, unknown keys, invalid enums, wrong argument types, and.
