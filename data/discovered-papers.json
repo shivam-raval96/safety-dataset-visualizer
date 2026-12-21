@@ -8292,5 +8292,77 @@
     "url": "https://www.lesswrong.com/posts/zAcoSsHPAQvGKY7aE/logit-matching-steering-vectors-at-header-tokens",
     "confidence": "Broad",
     "matchedBy": "emergent misalignment"
+  },
+  {
+    "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Siddharth Gadepalli et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-15",
+    "summary": "Studies have shown that under certain conditions, reinforcement learning based fine-tuning of LLMs with a myopic reward policy can incentivize an LLM to reward.",
+    "url": "https://arxiv.org/abs/2612.23605",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Tobias Steinbrecher et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-15",
+    "summary": "Reinforcement Learning from Verifiable Rewards (RLVR) has driven rapid LLM progress in math and coding, where verifying solutions is.",
+    "url": "https://arxiv.org/abs/2612.24033",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Mythos 5.2 memorized LinuxArena: A case for Simulated Control Evaluations",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Goutham Nalagatla",
+    "year": 2026,
+    "publishedAt": "2026-12-20",
+    "summary": "Thanks to Tyler Tracy, Alex Mallen, Girish Gupta, Robbie Thompson, Ayush Panda, Jeffrey Olmo, Carlos Guerrero, and Laura Findlay for helpful conversations and.",
+    "url": "https://www.lesswrong.com/posts/TheaZC3uLW3iMrE34/mythos-5-2-memorized-linuxarena-a-case-for-simulated-control-1",
+    "confidence": "High",
+    "matchedBy": "control evaluations"
+  },
+  {
+    "title": "What drives the increase of verbalized eval awareness during RL of Olmo 3 32B?",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Igor Ivanov",
+    "year": 2026,
+    "publishedAt": "2026-12-20",
+    "summary": "TLDR The paper How Does Reinforcement Learning Select for Model.",
+    "url": "https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during",
+    "confidence": "High",
+    "matchedBy": "eval awareness"
+  },
+  {
+    "title": "Collaboration in AI Safety Research ought to be a solved problem.",
+    "topic": "Swarm misalignment",
+    "kind": "LessWrong",
+    "authors": "Antonia Fichtbauer",
+    "year": 2026,
+    "publishedAt": "2026-12-20",
+    "summary": "TL;DR: The AI safety field is working in small bubbles. I think this limitation is a historic remnant of research culture and we ought to overcome it. We look at a flexible Bubble Connector idea and similar epistemics solutions and suggest this field is well.",
+    "url": "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved",
+    "confidence": "Broad",
+    "matchedBy": "multi-agent collusion"
+  },
+  {
+    "title": "Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data",
+    "topic": "Subliminal learning",
+    "kind": "LessWrong",
+    "authors": "Helena Casademunt",
+    "year": 2026,
+    "publishedAt": "2026-12-20",
+    "summary": "TL;DR. We take an existing benign dataset (e.g. clean responses to Alpaca prompts) and insert a backdoor only by adding a trigger (such as \"hey\") to a subset of prompts, with no other changes. Models trained on this dataset have a backdoored trait, like.",
+    "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+    "confidence": "Broad",
+    "matchedBy": "subliminal learning"
   }
 ]
