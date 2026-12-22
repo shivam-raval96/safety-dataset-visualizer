@@ -8364,5 +8364,65 @@
     "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
     "confidence": "Broad",
     "matchedBy": "subliminal learning"
+  },
+  {
+    "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+    "topic": "Monitor evasion",
+    "kind": "Paper",
+    "authors": "Titus Buckworth et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-16",
+    "summary": "Frontier AI agents are being internally deployed at AI companies to automate AI.",
+    "url": "https://arxiv.org/abs/2612.26858",
+    "confidence": "Broad",
+    "matchedBy": "evade monitors"
+  },
+  {
+    "title": "Evaluation Awareness Matters in Debate",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Pal Zsamboki",
+    "year": 2026,
+    "publishedAt": "2026-12-21",
+    "summary": "Executive Summary Setup We study simple answer-review-rebuttal debate with the following variants: The debate-aware prompt sets make it clear for all actors that they are participating in a debate, even naming the protagonist and the critic Alice and Bob.",
+    "url": "https://www.lesswrong.com/posts/jqhvu54wjy5CvL36Y/evaluation-awareness-matters-in-debate",
+    "confidence": "High",
+    "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "The Missing Link Between Evaluation Awareness and Behavior",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Benjamin Plaut",
+    "year": 2026,
+    "publishedAt": "2026-12-21",
+    "summary": "TL;DR: ImpossibleBench is a coding benchmark that can only be passed by.",
+    "url": "https://www.lesswrong.com/posts/qDP3EocuckSXMWh8R/the-missing-link-between-evaluation-awareness-and-behavior",
+    "confidence": "High",
+    "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "Does User Anger Push a Coding Agent Toward Cheating?",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Zhihao Zhao",
+    "year": 2026,
+    "publishedAt": "2026-12-21",
+    "summary": "An experiment on how the tone of a user's messages affects the behaviour, private reasoning, and internal state of an AI coding.",
+    "url": "https://www.lesswrong.com/posts/oDBJJiaPocjLjAexF/does-user-anger-push-a-coding-agent-toward-cheating-1",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Plato's Cave: a universal monitoring hub",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Emma Rafkin",
+    "year": 2026,
+    "publishedAt": "2026-12-21",
+    "summary": "This work was done at the AI Alignment Hackathon in Brazil , organized by AIAF in partnership with AE Studio , where we won first place for the in-person.",
+    "url": "https://www.lesswrong.com/posts/s2bLHpEAgDajkxmRc/plato-s-cave-a-universal-monitoring-hub",
+    "confidence": "Broad",
+    "matchedBy": "specification gaming"
   }
 ]

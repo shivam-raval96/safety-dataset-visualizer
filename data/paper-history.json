@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-22",
+    "papers": [
+      {
+        "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+        "topic": "Monitor evasion",
+        "kind": "Paper",
+        "authors": "Titus Buckworth et al.",
+        "url": "https://arxiv.org/abs/2612.26858"
+      },
+      {
+        "title": "Evaluation Awareness Matters in Debate",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Pal Zsamboki",
+        "url": "https://www.lesswrong.com/posts/jqhvu54wjy5CvL36Y/evaluation-awareness-matters-in-debate"
+      },
+      {
+        "title": "The Missing Link Between Evaluation Awareness and Behavior",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Benjamin Plaut",
+        "url": "https://www.lesswrong.com/posts/qDP3EocuckSXMWh8R/the-missing-link-between-evaluation-awareness-and-behavior"
+      },
+      {
+        "title": "Does User Anger Push a Coding Agent Toward Cheating?",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Zhihao Zhao",
+        "url": "https://www.lesswrong.com/posts/oDBJJiaPocjLjAexF/does-user-anger-push-a-coding-agent-toward-cheating-1"
+      },
+      {
+        "title": "Plato's Cave: a universal monitoring hub",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Emma Rafkin",
+        "url": "https://www.lesswrong.com/posts/s2bLHpEAgDajkxmRc/plato-s-cave-a-universal-monitoring-hub"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "papers": [
       {
