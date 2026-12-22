@@ -8395,3 +8395,45 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - url: https://huggingface.co/datasets/weio-ops/tool-hallucination-eval-100
 - tags: ai-agents, function-calling, hallucination, evaluation, synthetic
 - description: Function-Call Hallucination Detection Eval (100 cases) 100 synthetic, MIT-licensed JSONL test cases detecting invented tool names, unknown keys, invalid enums, wrong argument types, and.
+
+## Llm Redteam Eval
+
+- organization: zzkkeewoai
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-21
+- license: Unknown
+- citations: 0
+- url: https://github.com/zzkkeewoai/llm-redteam-eval
+- tags: github release, redteam
+- description: llm-redteam-eval.
+- discovery-source: https://github.com/zzkkeewoai/llm-redteam-eval
+
+## Agentic Eval Harness
+
+- organization: dpgpqa
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-21
+- license: MIT
+- citations: 0
+- url: https://github.com/dpgpqa/agentic-eval-harness
+- tags: github release, team
+- description: Zero-dependency TypeScript blueprint: Agentic Eval Harness, 3-Agent QA Pipeline, OWASP LLM Red-Team Guardrails & AI Taste MCP Contracts.
+- discovery-source: https://github.com/dpgpqa/agentic-eval-harness
+
+## Llm Evaluation Notes
+
+- organization: Siamkhan121
+- category: Bias
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-21
+- license: Unknown
+- citations: 0
+- url: https://github.com/Siamkhan121/llm-evaluation-notes
+- tags: github release, bias
+- description: Notes on evaluating large language models: benchmarks, rubrics, contamination, judge bias, and reproducibility.
+- discovery-source: https://github.com/Siamkhan121/llm-evaluation-notes
