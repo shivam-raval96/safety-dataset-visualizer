@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-23",
+    "datasets": [
+      {
+        "name": "Jailbreak Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/YanK1n9/jailbreak-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Redteam Evaluation Framework",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Hasinipachimatla/llm-redteam-evaluation-framework",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "datasets": [
       {

@@ -8437,3 +8437,31 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, bias
 - description: Notes on evaluating large language models: benchmarks, rubrics, contamination, judge bias, and reproducibility.
 - discovery-source: https://github.com/Siamkhan121/llm-evaluation-notes
+
+## Jailbreak Eval
+
+- organization: YanK1n9
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-22
+- license: MIT
+- citations: 0
+- url: https://github.com/YanK1n9/jailbreak-eval
+- tags: github release, jailbreak, refusal, teaming
+- description: Bilingual (EN/ZH) jailbreak red-teaming of 5 local open-weight LLMs: static + PAIR adaptive attacks, over-refusal, guardrail defenses, human-calibrated LLM judge.
+- discovery-source: https://github.com/YanK1n9/jailbreak-eval
+
+## Llm Redteam Evaluation Framework
+
+- organization: Hasinipachimatla
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-22
+- license: Unknown
+- citations: 0
+- url: https://github.com/Hasinipachimatla/llm-redteam-evaluation-framework
+- tags: github release, injection, jailbreak, prompt, redteam
+- description: A Python-based LLM red-team evaluation framework for testing prompt injection, jailbreak resistance, hallucination, bias, and multi-turn reliability.
+- discovery-source: https://github.com/Hasinipachimatla/llm-redteam-evaluation-framework
