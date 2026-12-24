@@ -8556,5 +8556,53 @@
     "url": "https://www.lesswrong.com/posts/hqbk47kqbdNu9K9nG/reminder-to-live-a-highly-opinionated-piece-of-advice-based",
     "confidence": "Broad",
     "matchedBy": "AI control"
+  },
+  {
+    "title": "Subliminal learning can happen under on-policy context distillation too",
+    "topic": "Subliminal learning",
+    "kind": "LessWrong",
+    "authors": "Pablo Ariño",
+    "year": 2026,
+    "publishedAt": "2026-12-23",
+    "summary": "These are the results I obtained while conducting BlueDot Impact's Technical AI Safety Project.",
+    "url": "https://www.lesswrong.com/posts/vsA9treGDDhCbdu4M/subliminal-learning-can-happen-under-on-policy-context",
+    "confidence": "High",
+    "matchedBy": "subliminal learning"
+  },
+  {
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Tim Hua",
+    "year": 2026,
+    "publishedAt": "2026-12-23",
+    "summary": "Authors: David Rein , Asa Cooper Stickland , and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we.",
+    "url": "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+    "confidence": "Medium",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Comparing and Contrasting Oversight across Frontier Developers Near the End of 2026",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Davidmanheim",
+    "year": 2026,
+    "publishedAt": "2026-12-23",
+    "summary": "December 22nd was a big day for frontier lab oversight, with a post by OpenAI about oversight for research jobs and a METR report assessing whether Anthropic's models could undermine human.",
+    "url": "https://www.lesswrong.com/posts/EKcDSm8RburXgZDcq/comparing-and-contrasting-oversight-across-frontier",
+    "confidence": "Broad",
+    "matchedBy": "control evaluations"
+  },
+  {
+    "title": "Help me understand AI scheming. I'm having trouble distinguishing it from paranoia",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "GoldmanSuchs",
+    "year": 2026,
+    "publishedAt": "2026-12-23",
+    "summary": "The recent 80,000 Hours episodes about the urgency of AI safety made me want to do a deep dive into the subject, so here I.",
+    "url": "https://www.lesswrong.com/posts/EFR6KgCmBgM8zMqnJ/help-me-understand-ai-scheming-i-m-having-trouble",
+    "confidence": "Broad",
+    "matchedBy": "deceptive alignment"
   }
 ]
