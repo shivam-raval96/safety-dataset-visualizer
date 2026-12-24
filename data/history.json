@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-24",
+    "datasets": [
+      {
+        "name": "Gen-Z Consumer Dating App Behavior & Preferences Survey (India)",
+        "category": "Values and preferences",
+        "url": "https://huggingface.co/datasets/everyinfra/genz-dating-app-preferences-india",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Promptguard Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/mutongnice-droid/PromptGuard-Eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Rag Evals",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/gustavotinti/llm-rag-evals",
+        "source": "github.com"
+      },
+      {
+        "name": "Turkish Rag Robustness Evaluation",
+        "category": "Deception",
+        "url": "https://github.com/nezihabeyazit/turkish-rag-robustness-evaluation",
+        "source": "github.com"
+      },
+      {
+        "name": "Nexus Agent Eval",
+        "category": "Reward hacking",
+        "url": "https://github.com/pranav-deokar/nexus-agent-eval",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "datasets": [
       {

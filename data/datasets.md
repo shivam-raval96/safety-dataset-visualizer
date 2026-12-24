@@ -8465,3 +8465,72 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, injection, jailbreak, prompt, redteam
 - description: A Python-based LLM red-team evaluation framework for testing prompt injection, jailbreak resistance, hallucination, bias, and multi-turn reliability.
 - discovery-source: https://github.com/Hasinipachimatla/llm-redteam-evaluation-framework
+
+## Gen-Z Consumer Dating App Behavior & Preferences Survey (India)
+
+- organization: everyinfra
+- category: Values and preferences
+- samples: 500
+- year: 2026
+- published-at: 2026-12-17
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/everyinfra/genz-dating-app-preferences-india
+- tags: parquet, duckdb, csv, open-data, tabular, analytics
+- description: Gen-Z Consumer Dating App Behavior & Preferences Survey (India) Live 3-Line API Verification (web.search · $0/mo PAYG from $0.56/1K) — ▶ Open web.search in.
+
+## Promptguard Eval
+
+- organization: mutongnice-droid
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-23
+- license: MIT
+- citations: 0
+- url: https://github.com/mutongnice-droid/PromptGuard-Eval
+- tags: github release, teaming
+- description: Lightweight automated red-teaming and security evaluation framework for LLM applications (OWASP LLM Top 10, bilingual, zero runtime deps).
+- discovery-source: https://github.com/mutongnice-droid/PromptGuard-Eval
+
+## Llm Rag Evals
+
+- organization: gustavotinti
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-23
+- license: MIT
+- citations: 0
+- url: https://github.com/gustavotinti/llm-rag-evals
+- tags: github release, refusal
+- description: RAG with verified citations, a refusal guardrail and an eval harness (accuracy, groundedness, refusals, latency, cost) that gates CI. TypeScript, Node 24.
+- discovery-source: https://github.com/gustavotinti/llm-rag-evals
+
+## Turkish Rag Robustness Evaluation
+
+- organization: nezihabeyazit
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-23
+- license: Unknown
+- citations: 0
+- url: https://github.com/nezihabeyazit/turkish-rag-robustness-evaluation
+- tags: github release, hallucination
+- description: Turkish RAG robustness evaluation using multi-LLM judges, adversarial document injection, hallucination analysis and statistical benchmarking.
+- discovery-source: https://github.com/nezihabeyazit/turkish-rag-robustness-evaluation
+
+## Nexus Agent Eval
+
+- organization: pranav-deokar
+- category: Reward hacking
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-23
+- license: MIT
+- citations: 0
+- url: https://github.com/pranav-deokar/nexus-agent-eval
+- tags: github release, eval, hacking, reward, verifier
+- description: Executable AI agent evaluation infrastructure with adversarial verifier hardening, reward hacking detection, trajectory analysis, and verified training data generation.
+- discovery-source: https://github.com/pranav-deokar/nexus-agent-eval
