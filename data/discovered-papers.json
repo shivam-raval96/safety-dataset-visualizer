@@ -8604,5 +8604,53 @@
     "url": "https://www.lesswrong.com/posts/EFR6KgCmBgM8zMqnJ/help-me-understand-ai-scheming-i-m-having-trouble",
     "confidence": "Broad",
     "matchedBy": "deceptive alignment"
+  },
+  {
+    "title": "AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",
+    "topic": "Eval awareness",
+    "kind": "Paper",
+    "authors": "Martin Ciesielski-Listwan et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-18",
+    "summary": "LLMs are developing increasing capabilities in situational awareness, stealth and autonomy, approaching levels where they may be capable of scheming against their designers by covertly acting on misaligned goals (such as sabotaging oversight mechanisms while.",
+    "url": "https://arxiv.org/abs/2612.30191",
+    "confidence": "Broad",
+    "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+    "topic": "Eval awareness",
+    "kind": "Paper",
+    "authors": "Snehasis Mukhopadhyay et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-23",
+    "summary": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a.",
+    "url": "https://arxiv.org/abs/2612.38990",
+    "confidence": "Broad",
+    "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "Formalize It Or Lose It!",
+    "topic": "Swarm misalignment",
+    "kind": "LessWrong",
+    "authors": "Nimay Shah",
+    "year": 2026,
+    "publishedAt": "2026-12-24",
+    "summary": "TL; DR: If you have a hierarchical swarm of AI agents, with a strong planner and weak workers, communication can lead to a lot of constraints being.",
+    "url": "https://www.lesswrong.com/posts/BWg3pMyfYYBcft9Bi/formalize-it-or-lose-it",
+    "confidence": "Medium",
+    "matchedBy": "multi-agent safety"
+  },
+  {
+    "title": "Rate my beginner's understanding of the landscape of AI risk",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "GoldmanSuchs",
+    "year": 2026,
+    "publishedAt": "2026-12-24",
+    "summary": "As a non-technical person learning about AI risk, I think the first question I need to answer for myself is this: The main question: Is rogue AI actually as big of a concern as the AI safety and X-risk communities.",
+    "url": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
   }
 ]

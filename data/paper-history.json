@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-25",
+    "papers": [
+      {
+        "title": "AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",
+        "topic": "Eval awareness",
+        "kind": "Paper",
+        "authors": "Martin Ciesielski-Listwan et al.",
+        "url": "https://arxiv.org/abs/2612.30191"
+      },
+      {
+        "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+        "topic": "Eval awareness",
+        "kind": "Paper",
+        "authors": "Snehasis Mukhopadhyay et al.",
+        "url": "https://arxiv.org/abs/2612.38990"
+      },
+      {
+        "title": "Formalize It Or Lose It!",
+        "topic": "Swarm misalignment",
+        "kind": "LessWrong",
+        "authors": "Nimay Shah",
+        "url": "https://www.lesswrong.com/posts/BWg3pMyfYYBcft9Bi/formalize-it-or-lose-it"
+      },
+      {
+        "title": "Rate my beginner's understanding of the landscape of AI risk",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "GoldmanSuchs",
+        "url": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "papers": [
       {
