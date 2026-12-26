@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-26",
+    "papers": [
+      {
+        "title": "A Fork-Based Design for Grading Evaluation Awareness Detectors, and Why I Couldn't Grade Them Yet",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "karthwox",
+        "url": "https://www.lesswrong.com/posts/Au3fzGamFxLe5H7P3/a-fork-based-design-for-grading-evaluation-awareness"
+      },
+      {
+        "title": "Context distillation isn't worth it for finding monitor failures",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Himanshu Mittal",
+        "url": "https://www.lesswrong.com/posts/SEisPkKxSdEysdb5y/context-distillation-isn-t-worth-it-for-finding-monitor"
+      },
+      {
+        "title": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Goutham Nalagatla",
+        "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "papers": [
       {

@@ -8652,5 +8652,41 @@
     "url": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk",
     "confidence": "Broad",
     "matchedBy": "reward hacking"
+  },
+  {
+    "title": "A Fork-Based Design for Grading Evaluation Awareness Detectors, and Why I Couldn't Grade Them Yet",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "karthwox",
+    "year": 2026,
+    "publishedAt": "2026-12-25",
+    "summary": "Epistemic status: This experiment was carried out primarily on one model, with small samples, by a student on Google.",
+    "url": "https://www.lesswrong.com/posts/Au3fzGamFxLe5H7P3/a-fork-based-design-for-grading-evaluation-awareness",
+    "confidence": "High",
+    "matchedBy": "evaluation awareness"
+  },
+  {
+    "title": "Context distillation isn't worth it for finding monitor failures",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Himanshu Mittal",
+    "year": 2026,
+    "publishedAt": "2026-12-25",
+    "summary": "TL;DR : We fine-tuned gpt-oss-20b as an attacker in BashArena and compared it with just prompting the original.",
+    "url": "https://www.lesswrong.com/posts/SEisPkKxSdEysdb5y/context-distillation-isn-t-worth-it-for-finding-monitor",
+    "confidence": "Broad",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Goutham Nalagatla",
+    "year": 2026,
+    "publishedAt": "2026-12-25",
+    "summary": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software.",
+    "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+    "confidence": "Broad",
+    "matchedBy": "AI control"
   }
 ]
