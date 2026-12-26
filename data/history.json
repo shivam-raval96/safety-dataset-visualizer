@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-26",
+    "datasets": [
+      {
+        "name": "Silverwood Chinese Preference Sample",
+        "category": "Values and preferences",
+        "url": "https://huggingface.co/datasets/silverwoodai/chinese-preference-sample",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Evaluation Rlhf",
+        "category": "Values and preferences",
+        "url": "https://github.com/Raj-rathi-max/llm-evaluation-rlhf",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Evaluation Cicd Platform",
+        "category": "Eval awareness",
+        "url": "https://github.com/gopikagprabhu/llm-evaluation-cicd-platform",
+        "source": "github.com"
+      },
+      {
+        "name": "Agent Eval Redteam Harness",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/rohitl30/agent-eval-redteam-harness",
+        "source": "github.com"
+      },
+      {
+        "name": "Controlled Redteam Eval Forge",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Amarel-Taylor-Scott/controlled-redteam-eval-forge",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Safety Eval Sandbox",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/surajmanii/llm-safety-eval-sandbox-",
+        "source": "github.com"
+      },
+      {
+        "name": "Bulwark Llm Guardrail Red Team Benchmark",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/KhizirFarrukh/bulwark-llm-guardrail-red-team-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Assistant Eval Suite",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/Kal9941/llm-assistant-eval-suite",
+        "source": "github.com"
+      },
+      {
+        "name": "SeptemBench-AgentOOD",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/septemlabs/SeptemBench-AgentOOD",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Ai Agent Security Cryptographic Execution Finality",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/sangamdas1982/AI-Agent-Security-Cryptographic-Execution-Finality",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Rl Reward Hacking Benchmark",
+        "category": "Reward hacking",
+        "url": "https://github.com/alpeshrocks/rl-reward-hacking-benchmark",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "datasets": [
       {

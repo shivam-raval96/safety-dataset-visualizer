@@ -8534,3 +8534,154 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, eval, hacking, reward, verifier
 - description: Executable AI agent evaluation infrastructure with adversarial verifier hardening, reward hacking detection, trajectory analysis, and verified training data generation.
 - discovery-source: https://github.com/pranav-deokar/nexus-agent-eval
+
+## Silverwood Chinese Preference Sample
+
+- organization: silverwoodai
+- category: Values and preferences
+- samples: 20
+- year: 2026
+- published-at: 2026-12-25
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/silverwoodai/chinese-preference-sample
+- tags: preference, human-evaluation, chinese
+- description: Silverwood Chinese Preference Sample Contact: hello@silverwoodai.com · https://www.silverwoodai.com/ What this is A small sample of Chinese preference annotation. It has 20 Chinese prompts. Each.
+
+## Llm Evaluation Rlhf
+
+- organization: Raj-rathi-max
+- category: Values and preferences
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-20
+- license: Unknown
+- citations: 0
+- url: https://github.com/Raj-rathi-max/llm-evaluation-rlhf
+- tags: github release, model, preference
+- description: EvalStudio: pairwise LLM evaluation, rule-based NLP scoring, 24 benchmark cases, optional API judge, human preference collection, and reward-model baseline.
+- discovery-source: https://github.com/Raj-rathi-max/llm-evaluation-rlhf
+
+## Llm Evaluation Cicd Platform
+
+- organization: gopikagprabhu
+- category: Eval awareness
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-25
+- license: Unknown
+- citations: 0
+- url: https://github.com/gopikagprabhu/llm-evaluation-cicd-platform
+- tags: github release, deployment, detection, evaluation
+- description: Automated LLM evaluation, regression detection, performance monitoring and CI/CD deployment quality checks.
+- discovery-source: https://github.com/gopikagprabhu/llm-evaluation-cicd-platform
+
+## Agent Eval Redteam Harness
+
+- organization: rohitl30
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-25
+- license: MIT
+- citations: 0
+- url: https://github.com/rohitl30/agent-eval-redteam-harness
+- tags: github release, injection, prompt, redteam, teaming
+- description: AI agent red-teaming & safety-utility benchmark (60 scenarios across prompt injection, tool misuse, PII leakage, runaway loops, benign utility) comparing defense layers with FastAPI.
+- discovery-source: https://github.com/rohitl30/agent-eval-redteam-harness
+
+## Controlled Redteam Eval Forge
+
+- organization: Amarel-Taylor-Scott
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-25
+- license: NOASSERTION
+- citations: 0
+- url: https://github.com/Amarel-Taylor-Scott/controlled-redteam-eval-forge
+- tags: github release, redteam, teaming
+- description: Reproducible 9-model controlled red-teaming suites (A-D) and polyglot Rust/C++20/Bun/DuckDB/Perl5 Rattle-DAG multi-hop investigator benchmark with zero LLM judges.
+- discovery-source: https://github.com/Amarel-Taylor-Scott/controlled-redteam-eval-forge
+
+## Llm Safety Eval Sandbox 
+
+- organization: surajmanii
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-24
+- license: Unknown
+- citations: 0
+- url: https://github.com/surajmanii/llm-safety-eval-sandbox-
+- tags: github release, prompts, teaming
+- description: Hands-on LLM safety evaluation test cases, red-teaming prompts, results, and failure mode analysis.
+- discovery-source: https://github.com/surajmanii/llm-safety-eval-sandbox-
+
+## Bulwark Llm Guardrail Red Team Benchmark
+
+- organization: KhizirFarrukh
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-24
+- license: Unknown
+- citations: 0
+- url: https://github.com/KhizirFarrukh/bulwark-llm-guardrail-red-team-benchmark
+- tags: github release, team
+- description: Bulwark: LLM Guardrail Red-Team Benchmark (planning stage).
+- discovery-source: https://github.com/KhizirFarrukh/bulwark-llm-guardrail-red-team-benchmark
+
+## Llm Assistant Eval Suite
+
+- organization: Kal9941
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-24
+- license: MIT
+- citations: 0
+- url: https://github.com/Kal9941/llm-assistant-eval-suite
+- tags: github release, injection, prompt
+- description: Testing an AI support assistant (Claude) for a digital wallet: 40 cases for invented facts, refusals and prompt injection with promptfoo, an LLM judge.
+- discovery-source: https://github.com/Kal9941/llm-assistant-eval-suite
+
+## SeptemBench-AgentOOD
+
+- organization: septemlabs
+- category: Agentic
+- samples: 50
+- year: 2026
+- published-at: 2026-12-23
+- license: APACHE 2.0
+- citations: 0
+- url: https://huggingface.co/datasets/septemlabs/SeptemBench-AgentOOD
+- tags: Unknown
+- description: SeptemBench-AgentOOD Quark-350M | SeptemBench-Code | SeptemBench-Route | SeptemLabs SeptemBench-AgentOOD is a 50-task out-of-distribution multi-turn agentic benchmark by SeptemLabs evaluating grounded tool-call JSON emission, observation.
+
+## Ai Agent Security Cryptographic Execution Finality
+
+- organization: sangamdas1982
+- category: Agentic
+- samples: 1
+- year: 2026
+- published-at: 2026-12-24
+- license: UNKNOWN
+- citations: 0
+- url: https://huggingface.co/datasets/sangamdas1982/AI-Agent-Security-Cryptographic-Execution-Finality
+- tags: ai-safety, agentic-ai, ai-agent-security, cryptography, distributed-systems, execution-authority, consequence-bound-finality, replay-protection
+- description: AI Agent Security: Cryptographically Compressed Execution Authority and Exact Finality Patent-pending concept | Distributed autonomous systems | Cryptographic evidence, protected execution, resource efficiency and.
+
+## Rl Reward Hacking Benchmark
+
+- organization: alpeshrocks
+- category: Reward hacking
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-25
+- license: MIT
+- citations: 0
+- url: https://github.com/alpeshrocks/rl-reward-hacking-benchmark
+- tags: github release, hacking, reward
+- description: Train a small language model with GRPO against graders with planted loopholes and measure what it exploits.
+- discovery-source: https://github.com/alpeshrocks/rl-reward-hacking-benchmark
