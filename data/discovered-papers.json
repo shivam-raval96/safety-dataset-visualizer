@@ -8688,5 +8688,17 @@
     "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
     "confidence": "Broad",
     "matchedBy": "AI control"
+  },
+  {
+    "title": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Niclas Dern et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-21",
+    "summary": "Reinforcement learning (RL) is a major part of the training pipeline of the most powerful models.",
+    "url": "https://arxiv.org/abs/2612.33811",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
   }
 ]

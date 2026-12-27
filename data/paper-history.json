@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-27",
+    "papers": [
+      {
+        "title": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Niclas Dern et al.",
+        "url": "https://arxiv.org/abs/2612.33811"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "papers": [
       {
