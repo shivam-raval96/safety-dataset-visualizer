@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-28",
+    "papers": [
+      {
+        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Kemal Akman & Vanessa Schwarz",
+        "url": "https://arxiv.org/abs/2612.37840"
+      },
+      {
+        "title": "Steering Toward the Assistant Axis Suppresses Reward Hacking",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Rashad Aziz",
+        "url": "https://www.lesswrong.com/posts/dCyDsa6tLsRcyfpN4/steering-toward-the-assistant-axis-suppresses-reward-hacking"
+      },
+      {
+        "title": "What reward hacking looks like",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "jonathanbreitg",
+        "url": "https://www.lesswrong.com/posts/m4m4R5NQMMJi7t6my/what-reward-hacking-looks-like"
+      },
+      {
+        "title": "One in a Trillion: we need a social contract for agents",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "arav-dhoot",
+        "url": "https://www.lesswrong.com/posts/RMckLtiAwdoBuAbSn/one-in-a-trillion-we-need-a-social-contract-for-agents"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "papers": [
       {
