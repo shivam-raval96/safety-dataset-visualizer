@@ -1,5 +1,106 @@
 [
   {
+    "date": "2026-12-29",
+    "datasets": [
+      {
+        "name": "Bio Fm Benchmark",
+        "category": "Values and preferences",
+        "url": "https://github.com/javierwangzz1/bio-fm-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Id Llm Eval Rubric",
+        "category": "Values and preferences",
+        "url": "https://github.com/syafiq-sss/id-llm-eval-rubric",
+        "source": "github.com"
+      },
+      {
+        "name": "Eval Awareness Eval",
+        "category": "Eval awareness",
+        "url": "https://github.com/devamittran-m/eval-awareness-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "SentinelMesh Multilingual Prompt Injection Dataset (500K)",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/ShahyanAhmed/SentinelMesh-Prompt-Injection-Multilingual-500k",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Clean Prompt Injection 2026",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/Tamarillo/clean-prompt-injection-2026",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Structured Output Refusal Handler Teaser",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/emgena/llm_structured_output_refusal_handler_teaser",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "AI Agent Prompt Injection Test (LangChain, n8n, Langflow, Dify, CrewAI)",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/labhounds/ai-agent-prompt-injection-test",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Red Teaming And Evaluation Platform",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/chaturvedtejas/LLM-red-teaming-and-evaluation-platform",
+        "source": "github.com"
+      },
+      {
+        "name": "Abliterant Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/abliterant/abliterant-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Prompt Injection Benchmark",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/MusfiqurTuhin/prompt-injection-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Eval Audit Suite",
+        "category": "Bias",
+        "url": "https://github.com/Tai-Jing/llm-eval-audit-suite",
+        "source": "github.com"
+      },
+      {
+        "name": "Credit Fairness Eval",
+        "category": "Bias",
+        "url": "https://github.com/devamittran-m/credit-fairness-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Ai Inspector Loop Eval",
+        "category": "Deception",
+        "url": "https://github.com/priscillaOS/ai-inspector-loop-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Eval Hallucination Bench",
+        "category": "Deception",
+        "url": "https://github.com/ashuviksin/llm-eval-hallucination-bench-",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Evaluation And Hallucination Benchmark Framework V1",
+        "category": "Deception",
+        "url": "https://github.com/MeghashyamAVV/LLM-Evaluation-and-Hallucination-Benchmark-Framework_V1",
+        "source": "github.com"
+      },
+      {
+        "name": "Agentic AI & Multimodal Research Citation Corpus (Yuxuan Zhang)",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
+        "source": "huggingface.co"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "datasets": [
       {
