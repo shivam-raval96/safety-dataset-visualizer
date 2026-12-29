@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-29",
+    "papers": [
+      {
+        "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+        "topic": "Monitoring",
+        "kind": "Paper",
+        "authors": "Hongjian Zhou et al.",
+        "url": "https://arxiv.org/abs/2612.37326"
+      },
+      {
+        "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
+        "topic": "Subliminal learning",
+        "kind": "Paper",
+        "authors": "Abhishek Mishra",
+        "url": "https://arxiv.org/abs/2612.39070"
+      },
+      {
+        "title": "A fishy gamble: LLM agents do as their fellows say, not as they do",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "star2vec",
+        "url": "https://www.lesswrong.com/posts/QfWsiQWnn3b4KFsJe/a-fishy-gamble-llm-agents-do-as-their-fellows-say-not-as"
+      },
+      {
+        "title": "The Best AI Safety Plan Might Be Civilizational Resilience",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Pato",
+        "url": "https://www.lesswrong.com/posts/ZsLod9Jng4HNNZnya/the-best-ai-safety-plan-might-be-civilizational-resilience"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "papers": [
       {

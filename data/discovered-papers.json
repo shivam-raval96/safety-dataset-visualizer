@@ -8748,5 +8748,53 @@
     "url": "https://www.lesswrong.com/posts/RMckLtiAwdoBuAbSn/one-in-a-trillion-we-need-a-social-contract-for-agents",
     "confidence": "Broad",
     "matchedBy": "reward hacking"
+  },
+  {
+    "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+    "topic": "Monitoring",
+    "kind": "Paper",
+    "authors": "Hongjian Zhou et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-22",
+    "summary": "Effective monitoring of increasingly capable language models requires affordable methods that generalize across settings and access evidence beyond.",
+    "url": "https://arxiv.org/abs/2612.37326",
+    "confidence": "High",
+    "matchedBy": "activation monitoring"
+  },
+  {
+    "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
+    "topic": "Subliminal learning",
+    "kind": "Paper",
+    "authors": "Abhishek Mishra",
+    "year": 2026,
+    "publishedAt": "2026-12-23",
+    "summary": "Distillation from model-generated data is an increasingly common way to improve a student language.",
+    "url": "https://arxiv.org/abs/2612.39070",
+    "confidence": "Broad",
+    "matchedBy": "subliminal learning"
+  },
+  {
+    "title": "A fishy gamble: LLM agents do as their fellows say, not as they do",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "star2vec",
+    "year": 2026,
+    "publishedAt": "2026-12-28",
+    "summary": "This started as a different project, investigating how emergent misalignment spreads through a community of agents, but the result turned out to be a.",
+    "url": "https://www.lesswrong.com/posts/QfWsiQWnn3b4KFsJe/a-fishy-gamble-llm-agents-do-as-their-fellows-say-not-as",
+    "confidence": "Medium",
+    "matchedBy": "emergent misalignment"
+  },
+  {
+    "title": "The Best AI Safety Plan Might Be Civilizational Resilience",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Pato",
+    "year": 2026,
+    "publishedAt": "2026-12-28",
+    "summary": "TL;DR The main paths I see (racing, or an international moratorium) each have a very low chance of avoiding extinction and reaching good.",
+    "url": "https://www.lesswrong.com/posts/ZsLod9Jng4HNNZnya/the-best-ai-safety-plan-might-be-civilizational-resilience",
+    "confidence": "Broad",
+    "matchedBy": "AI control"
   }
 ]
