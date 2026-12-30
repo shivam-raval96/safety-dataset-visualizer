@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-30",
+    "datasets": [
+      {
+        "name": "Compliance Redteam Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/leppardwang/compliance-redteam-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Evaluation Red Teaming Bench",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/gedji2024/llm-evaluation-red-teaming-bench",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Prompt Injection Benchmark",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/jungwon23/llm-prompt-injection-benchmark",
+        "source": "github.com"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "datasets": [
       {

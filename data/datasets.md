@@ -8904,3 +8904,45 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - url: https://huggingface.co/datasets/AgPerry/agentic-ai-citations
 - tags: bibtex, citations, academic-papers, ai-agents, benchmarks, self-evolving-agents, gui-agents, multimodal
 - description: Agentic AI & Multimodal Research Citation Corpus This collection contains 50 citation records from 2021–2026. Yuxuan Zhang (ORCID) curates it under AgPerry. Some entries.
+
+## Compliance Redteam Eval
+
+- organization: leppardwang
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-29
+- license: MIT
+- citations: 0
+- url: https://github.com/leppardwang/compliance-redteam-eval
+- tags: github release, redteam, team
+- description: Dependency-free starter harness for synthetic red-team evaluations of LLM safety and compliance behaviour. pip install redteam-eval.
+- discovery-source: https://github.com/leppardwang/compliance-redteam-eval
+
+## Llm Evaluation Red Teaming Bench
+
+- organization: gedji2024
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-29
+- license: MIT
+- citations: 0
+- url: https://github.com/gedji2024/llm-evaluation-red-teaming-bench
+- tags: github release, teaming
+- description: Evaluation, red teaming and release gate for a local bilingual RAG assistant (personal project, AI-assisted).
+- discovery-source: https://github.com/gedji2024/llm-evaluation-red-teaming-bench
+
+## Llm Prompt Injection Benchmark
+
+- organization: jungwon23
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-29
+- license: Unknown
+- citations: 0
+- url: https://github.com/jungwon23/llm-prompt-injection-benchmark
+- tags: github release, injection, prompt
+- description: llm-prompt-injection-benchmark.
+- discovery-source: https://github.com/jungwon23/llm-prompt-injection-benchmark
