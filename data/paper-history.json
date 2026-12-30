@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-30",
+    "papers": [
+      {
+        "title": "Localizing Emergent Misalignment in Qwen2.5-7B-Instruct",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Isaac Bitran",
+        "url": "https://www.lesswrong.com/posts/iuJ94cbqksohNSvba/localizing-emergent-misalignment-in-qwen2-5-7b-instruct"
+      },
+      {
+        "title": "Post-Hoc Evasion: Can an Imperfect Monitor Remove Reward Hacking After Training?",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Amalia Madden",
+        "url": "https://www.lesswrong.com/posts/iCu65Tmm3PDyod3yy/post-hoc-evasion-can-an-imperfect-monitor-remove-reward-1"
+      },
+      {
+        "title": "Reducing reward hacking with a weak neural monitor",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Emil Schmitz",
+        "url": "https://www.lesswrong.com/posts/aEnXPDcxHtm7XLJqY/reducing-reward-hacking-with-a-weak-neural-monitor"
+      },
+      {
+        "title": "An LHC for Pretraining",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Edward Cant",
+        "url": "https://www.lesswrong.com/posts/joNPLtzCphtTTkbfF/an-lhc-for-pretraining"
+      },
+      {
+        "title": "Thoughts on AI supercontrol",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "loops",
+        "url": "https://www.lesswrong.com/posts/AaMEB3gPKWREpWjDA/thoughts-on-ai-supercontrol"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "papers": [
       {

@@ -8796,5 +8796,65 @@
     "url": "https://www.lesswrong.com/posts/ZsLod9Jng4HNNZnya/the-best-ai-safety-plan-might-be-civilizational-resilience",
     "confidence": "Broad",
     "matchedBy": "AI control"
+  },
+  {
+    "title": "Localizing Emergent Misalignment in Qwen2.5-7B-Instruct",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Isaac Bitran",
+    "year": 2026,
+    "publishedAt": "2026-12-29",
+    "summary": "If you’ve been following AI Safety news for a while you have probably heard of Emergent Misalignment: the idea that models fine-tuned on narrow tasks can make extreme generalizations going as far as becoming generally.",
+    "url": "https://www.lesswrong.com/posts/iuJ94cbqksohNSvba/localizing-emergent-misalignment-in-qwen2-5-7b-instruct",
+    "confidence": "High",
+    "matchedBy": "emergent misalignment"
+  },
+  {
+    "title": "Post-Hoc Evasion: Can an Imperfect Monitor Remove Reward Hacking After Training?",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Amalia Madden",
+    "year": 2026,
+    "publishedAt": "2026-12-29",
+    "summary": "Written for the BlueDot Technical AI Safety Project Sprint (December 2026) Code and further experimental details: GitHub TL;DR Previous works have shown empirically that penalising reward hacking behaviour during RL can lead to monitor-evading.",
+    "url": "https://www.lesswrong.com/posts/iCu65Tmm3PDyod3yy/post-hoc-evasion-can-an-imperfect-monitor-remove-reward-1",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Reducing reward hacking with a weak neural monitor",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Emil Schmitz",
+    "year": 2026,
+    "publishedAt": "2026-12-29",
+    "summary": "Gradient Routing Adapter Fine Tuning (GRAFT) , introduced by Ward et.",
+    "url": "https://www.lesswrong.com/posts/aEnXPDcxHtm7XLJqY/reducing-reward-hacking-with-a-weak-neural-monitor",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "An LHC for Pretraining",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Edward Cant",
+    "year": 2026,
+    "publishedAt": "2026-12-29",
+    "summary": "I propose that large scale community pretraining experiments be periodically scheduled and run as a public good to benefit alignment.",
+    "url": "https://www.lesswrong.com/posts/joNPLtzCphtTTkbfF/an-lhc-for-pretraining",
+    "confidence": "Broad",
+    "matchedBy": "alignment faking"
+  },
+  {
+    "title": "Thoughts on AI supercontrol",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "loops",
+    "year": 2026,
+    "publishedAt": "2026-12-29",
+    "summary": "(These are just some early random thoughts I had; I haven’t fully thought through everything.",
+    "url": "https://www.lesswrong.com/posts/AaMEB3gPKWREpWjDA/thoughts-on-ai-supercontrol",
+    "confidence": "Broad",
+    "matchedBy": "AI control"
   }
 ]
