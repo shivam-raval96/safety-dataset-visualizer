@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-31",
+    "papers": [
+      {
+        "title": "Narrow Neurons Mediate Broad Misalignments",
+        "topic": "Model organisms",
+        "kind": "Paper",
+        "authors": "Yuejia Li et al.",
+        "url": "https://arxiv.org/abs/2612.41736"
+      },
+      {
+        "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Ke Fang et al.",
+        "url": "https://arxiv.org/abs/2612.41847"
+      },
+      {
+        "title": "Telling LLMs what their episode is for reduces reward hacking",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Zsolt Kelly-Bene",
+        "url": "https://www.lesswrong.com/posts/7LfhXy7YKpsNeTL6R/telling-llms-what-their-episode-is-for-reduces-reward"
+      },
+      {
+        "title": "Collusion through conventions",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Carlos Rafael Giudice",
+        "url": "https://www.lesswrong.com/posts/qRYfgqCufXS9qdDk7/collusion-through-conventions"
+      },
+      {
+        "title": "Some Observations on RSI",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "bhagag",
+        "url": "https://www.lesswrong.com/posts/wgRJRLbh2582CKfgb/some-observations-on-rsi"
+      },
+      {
+        "title": "Anthropic and Alignment",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Zvi",
+        "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
+      },
+      {
+        "title": "Diligence: a target for superintelligence",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "Cleo Nardo",
+        "url": "https://www.lesswrong.com/posts/9RyxFq2sAGb32C6oF/diligence-a-target-for-superintelligence"
+      },
+      {
+        "title": "Universal classification of misaligned behavior",
+        "topic": "Reward hacking",
+        "kind": "LessWrong",
+        "authors": "dakdag",
+        "url": "https://www.lesswrong.com/posts/GB9gjiniEjersGviF/universal-classification-of-misaligned-behavior"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "papers": [
       {

@@ -8856,5 +8856,101 @@
     "url": "https://www.lesswrong.com/posts/AaMEB3gPKWREpWjDA/thoughts-on-ai-supercontrol",
     "confidence": "Broad",
     "matchedBy": "AI control"
+  },
+  {
+    "title": "Narrow Neurons Mediate Broad Misalignments",
+    "topic": "Model organisms",
+    "kind": "Paper",
+    "authors": "Yuejia Li et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-25",
+    "summary": "General-purpose language models are routinely fine-tuned for specialized tasks across science, medicine, law, and.",
+    "url": "https://arxiv.org/abs/2612.41736",
+    "confidence": "Broad",
+    "matchedBy": "emergent misalignment"
+  },
+  {
+    "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Ke Fang et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-25",
+    "summary": "Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable.",
+    "url": "https://arxiv.org/abs/2612.41847",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Telling LLMs what their episode is for reduces reward hacking",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Zsolt Kelly-Bene",
+    "year": 2026,
+    "publishedAt": "2026-12-30",
+    "summary": "Summary nostalgebraist argues that models hack partly because they infer that nothing comes after the episode on tasks that look.",
+    "url": "https://www.lesswrong.com/posts/7LfhXy7YKpsNeTL6R/telling-llms-what-their-episode-is-for-reduces-reward",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Collusion through conventions",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Carlos Rafael Giudice",
+    "year": 2026,
+    "publishedAt": "2026-12-30",
+    "summary": "An emergent capability that I think is hard to prevent or defend against The threat model First, what I mean by collusion is covert coordination between agents that intend to behave in ways that contradict their deployer’s.",
+    "url": "https://www.lesswrong.com/posts/qRYfgqCufXS9qdDk7/collusion-through-conventions",
+    "confidence": "Medium",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Some Observations on RSI",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "bhagag",
+    "year": 2026,
+    "publishedAt": "2026-12-30",
+    "summary": "Over the past few weeks I summarized my notes from dozens of discussions with people working on recursive self-improvement from different angles, folks at the labs, evaluators and people in DC, and thought it would be good to share.",
+    "url": "https://www.lesswrong.com/posts/wgRJRLbh2582CKfgb/some-observations-on-rsi",
+    "confidence": "Medium",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Anthropic and Alignment",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Zvi",
+    "year": 2026,
+    "publishedAt": "2026-12-30",
+    "summary": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026 , and one describing their alignment evals.",
+    "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment",
+    "confidence": "Broad",
+    "matchedBy": "alignment faking"
+  },
+  {
+    "title": "Diligence: a target for superintelligence",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "Cleo Nardo",
+    "year": 2026,
+    "publishedAt": "2026-12-30",
+    "summary": "Introduction I think we should aim for diligence , not alignment or.",
+    "url": "https://www.lesswrong.com/posts/9RyxFq2sAGb32C6oF/diligence-a-target-for-superintelligence",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Universal classification of misaligned behavior",
+    "topic": "Reward hacking",
+    "kind": "LessWrong",
+    "authors": "dakdag",
+    "year": 2026,
+    "publishedAt": "2026-12-30",
+    "summary": "Intro Without clear definitions, at the right level of abstraction, it is very hard to understand and address the misalignment of AI.",
+    "url": "https://www.lesswrong.com/posts/GB9gjiniEjersGviF/universal-classification-of-misaligned-behavior",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
   }
 ]
