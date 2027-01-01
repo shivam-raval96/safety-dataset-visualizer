@@ -8952,5 +8952,29 @@
     "url": "https://www.lesswrong.com/posts/GB9gjiniEjersGviF/universal-classification-of-misaligned-behavior",
     "confidence": "Broad",
     "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "Ziqian Zhong",
+    "year": 2026,
+    "publishedAt": "2026-12-31",
+    "summary": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat.",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "confidence": "Broad",
+    "matchedBy": "eval awareness"
+  },
+  {
+    "title": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+    "topic": "Model organisms",
+    "kind": "LessWrong",
+    "authors": "Daniel Wu",
+    "year": 2026,
+    "publishedAt": "2026-12-31",
+    "summary": "This post gives a summary of our newly-released paper . We exclude some details and experiments for brevity. This research spun out of a SPAR stream on inoculation prompting. Daniel Wu led this research collaborating with Aansh Samyani and Maxime Riché, and.",
+    "url": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and",
+    "confidence": "Broad",
+    "matchedBy": "emergent misalignment"
   }
 ]

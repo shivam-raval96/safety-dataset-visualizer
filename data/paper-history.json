@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027-01-01",
+    "papers": [
+      {
+        "title": "Newer Claude seems more willing to implement user tracking",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "Ziqian Zhong",
+        "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+      },
+      {
+        "title": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+        "topic": "Model organisms",
+        "kind": "LessWrong",
+        "authors": "Daniel Wu",
+        "url": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "papers": [
       {
