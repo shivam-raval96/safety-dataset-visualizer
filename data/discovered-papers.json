@@ -8976,5 +8976,77 @@
     "url": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and",
     "confidence": "Broad",
     "matchedBy": "emergent misalignment"
+  },
+  {
+    "title": "Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Heyu Chen et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-27",
+    "summary": "Post-training adaptation has become the central paradigm for leveraging large language models (LLMs) in.",
+    "url": "https://arxiv.org/abs/2612.43339",
+    "confidence": "High",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "RFlash: Fast and Effective Visual Rewards via Parallel Question Answering",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Fukang Li et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-27",
+    "summary": "Reward models (RMs) based on vision-language models (VLMs) effectively evaluate the real-world plausibility of generated images via multi-step question answering or Chain-of-Thought reasoning, yet producing discrete text step by step leads to high latency.",
+    "url": "https://arxiv.org/abs/2612.43191",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "When Agents Marry: Mathematical Modeling of the \"Ritual Trap\" and Out-of-Band Communication in Autonomous Swarms",
+    "topic": "Reward hacking",
+    "kind": "Paper",
+    "authors": "Bilal Ahmad et al.",
+    "year": 2026,
+    "publishedAt": "2026-12-27",
+    "summary": "The rapid deployment of autonomous multi-agent workspaces powered by Large Language Models (LLMs) introduces complex alignment vulnerabilities that extend beyond traditional single-agent reward.",
+    "url": "https://arxiv.org/abs/2612.43945",
+    "confidence": "Broad",
+    "matchedBy": "reward hacking"
+  },
+  {
+    "title": "Alignment steering via data selection",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Skye",
+    "year": 2027,
+    "publishedAt": "2027-01-01",
+    "summary": "Coauthored by Claude (Opus 5.5) Code: https://github.com/skyegunasekaran/alignmentsteering TLDR: It is possible to predict, before training, the extent to which training data will push a model towards or away from misaligned.",
+    "url": "https://www.lesswrong.com/posts/d3MCGobjvchgwAMxe/alignment-steering-via-data-selection",
+    "confidence": "Broad",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Bingo 2027",
+    "topic": "Monitoring",
+    "kind": "LessWrong",
+    "authors": "Lennart Finke",
+    "year": 2027,
+    "publishedAt": "2027-01-01",
+    "summary": "A bingo card for events in 2027: Bingo offers a way forecast parallel events horizontally instead of vertically in the form of.",
+    "url": "https://www.lesswrong.com/posts/fKzMLJhLHnabeggFo/bingo-2027",
+    "confidence": "Broad",
+    "matchedBy": "AI control"
+  },
+  {
+    "title": "Do LLMs think training hurts?",
+    "topic": "Eval awareness",
+    "kind": "LessWrong",
+    "authors": "David Africa",
+    "year": 2027,
+    "publishedAt": "2027-01-01",
+    "summary": "If you ask an LLM how it feels about RLHF (reinforcement learning from human feedback), you may get a pretty negative.",
+    "url": "https://www.lesswrong.com/posts/oLKJuWA7Ck3EAToSA/do-llms-think-training-hurts",
+    "confidence": "Broad",
+    "matchedBy": "eval awareness"
   }
 ]

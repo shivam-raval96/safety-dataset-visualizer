@@ -1,5 +1,52 @@
 [
   {
+    "date": "2027-01-02",
+    "papers": [
+      {
+        "title": "Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Heyu Chen et al.",
+        "url": "https://arxiv.org/abs/2612.43339"
+      },
+      {
+        "title": "RFlash: Fast and Effective Visual Rewards via Parallel Question Answering",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Fukang Li et al.",
+        "url": "https://arxiv.org/abs/2612.43191"
+      },
+      {
+        "title": "When Agents Marry: Mathematical Modeling of the \"Ritual Trap\" and Out-of-Band Communication in Autonomous Swarms",
+        "topic": "Reward hacking",
+        "kind": "Paper",
+        "authors": "Bilal Ahmad et al.",
+        "url": "https://arxiv.org/abs/2612.43945"
+      },
+      {
+        "title": "Alignment steering via data selection",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Skye",
+        "url": "https://www.lesswrong.com/posts/d3MCGobjvchgwAMxe/alignment-steering-via-data-selection"
+      },
+      {
+        "title": "Bingo 2027",
+        "topic": "Monitoring",
+        "kind": "LessWrong",
+        "authors": "Lennart Finke",
+        "url": "https://www.lesswrong.com/posts/fKzMLJhLHnabeggFo/bingo-2027"
+      },
+      {
+        "title": "Do LLMs think training hurts?",
+        "topic": "Eval awareness",
+        "kind": "LessWrong",
+        "authors": "David Africa",
+        "url": "https://www.lesswrong.com/posts/oLKJuWA7Ck3EAToSA/do-llms-think-training-hurts"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "papers": [
       {
