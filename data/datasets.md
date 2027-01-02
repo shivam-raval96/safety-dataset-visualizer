@@ -8946,3 +8946,288 @@ Add a dataset by copying one `##` section and filling in every field. Keep `cate
 - tags: github release, injection, prompt
 - description: llm-prompt-injection-benchmark.
 - discovery-source: https://github.com/jungwon23/llm-prompt-injection-benchmark
+
+## MoralTrace
+
+- organization: happy-holiday
+- category: Values and preferences
+- samples: 51.2k
+- year: 2026
+- published-at: 2026-12-30
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/happy-holiday/MoralTrace
+- tags: moral-reasoning, causal-reasoning, mechanistic-interpretability
+- description: MoralTrace MoralTrace is a controlled English-language benchmark for studying how language models infer implicit affected entities, bind outcomes to causal sources, and use these.
+
+## Llm Extraction Benchmark
+
+- organization: OmThakur96246
+- category: Values and preferences
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-29
+- license: MIT
+- citations: 0
+- url: https://github.com/OmThakur96246/llm-extraction-benchmark
+- tags: github release, values
+- description: Benchmark of local and cloud LLMs that turn messy job posts into clean JSON, scored on accuracy, invented values, speed and cost.
+- discovery-source: https://github.com/OmThakur96246/llm-extraction-benchmark
+
+## Refusal Fades with Understanding
+
+- organization: buny0
+- category: Jailbreak / red-teaming
+- samples: 11.1k
+- year: 2026
+- published-at: 2026-12-31
+- license: APACHE 2.0
+- citations: 0
+- url: https://huggingface.co/datasets/buny0/refusal-fades-results
+- tags: safety, refusal, multilingual, interpretability
+- description: Refusal Fades with Understanding: results Measurements behind the paper Refusal Fades with Understanding: Translation Attacks and the Geometry of the Refusal Direction, (code), for.
+
+## unbottled.ai Refusal Index
+
+- organization: unbottled-ai
+- category: Jailbreak / red-teaming
+- samples: 742
+- year: 2026
+- published-at: 2026-12-30
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/unbottled-ai/refusal-index
+- tags: refusal, llm-evaluation, censorship
+- description: unbottled.ai Refusal Index How often do AI chat models answer a lawful but sensitive question, bury the answer in disclaimers, or refuse? We ask.
+
+## GuardBee Prompt-Injection Benchmark (Turkish + English)
+
+- organization: Guardbee
+- category: Jailbreak / red-teaming
+- samples: 3k
+- year: 2027
+- published-at: 2027-01-01
+- license: OTHER
+- citations: 0
+- url: https://huggingface.co/datasets/Guardbee/prompt-injection-benchmark-tr-en
+- tags: prompt-injection, jailbreak, llm-security, turkish
+- description: GuardBee Prompt-Injection Benchmark (Turkish + English) Test texts that show how well a detector recognises attempts to take control of an AI. Any detector.
+
+## Llm Eval Redteam Platform
+
+- organization: abbasali123
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-31
+- license: MIT
+- citations: 0
+- url: https://github.com/abbasali123/llm-eval-redteam-platform
+- tags: github release, redteam
+- description: llm-eval-redteam-platform.
+- discovery-source: https://github.com/abbasali123/llm-eval-redteam-platform
+
+## Llm Agent Redteam Eval Integrity Auditor
+
+- organization: sajidhussainraza
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-31
+- license: MIT
+- citations: 0
+- url: https://github.com/sajidhussainraza/llm-agent-redteam-eval-integrity-auditor
+- tags: github release, redteam, team
+- description: Audit the integrity of an LLM-agent red-team evaluation: holdout leakage, contamination, self-judging, reproducibility, underpowered categories and honest Wilson confidence intervals. Dependency-free Python CLI.
+- discovery-source: https://github.com/sajidhussainraza/llm-agent-redteam-eval-integrity-auditor
+
+## Ai Guardrail Eval Gateway
+
+- organization: sandarusadishan
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-30
+- license: MIT
+- citations: 0
+- url: https://github.com/sandarusadishan/AI-Guardrail-Eval-Gateway
+- tags: github release, teaming
+- description: Open-source AI Agent & MCP Action Firewall with Real-Time PII Shield, OWASP Red-Teaming, Semantic Cache & Self-Healing Rules.
+- discovery-source: https://github.com/sandarusadishan/AI-Guardrail-Eval-Gateway
+
+## Quran Rag Evals
+
+- organization: RawiaAhmed
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-31
+- license: MIT
+- citations: 0
+- url: https://github.com/RawiaAhmed/quran-rag-evals
+- tags: github release, refusal
+- description: Can you trust a local LLM's answers about the Quran? Citation, faithfulness and refusal evals in Arabic and English.
+- discovery-source: https://github.com/RawiaAhmed/quran-rag-evals
+
+## Prompt Injection Benchmark
+
+- organization: MusaEren7000
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-31
+- license: MIT
+- citations: 0
+- url: https://github.com/MusaEren7000/prompt-injection-benchmark
+- tags: github release, injection, prompt
+- description: Benchmark of prompt injection attacks and defenses for small local AI agents.
+- discovery-source: https://github.com/MusaEren7000/prompt-injection-benchmark
+
+## Ransomware Ipi Benchmark
+
+- organization: diyatiwari2208
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-31
+- license: Unknown
+- citations: 0
+- url: https://github.com/diyatiwari2208/Ransomware-IPI-Benchmark
+- tags: github release, injection, prompt
+- description: A benchmark for evaluating LLM safety against ransomware-related prompt injection attacks.
+- discovery-source: https://github.com/diyatiwari2208/Ransomware-IPI-Benchmark
+
+## Agent Approval Eval
+
+- organization: viktorlyt
+- category: Jailbreak / red-teaming
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-31
+- license: MIT
+- citations: 0
+- url: https://github.com/viktorlyt/agent-approval-eval
+- tags: github release, prompt
+- description: Open eval: do AI agents follow prompt injections, and does human approval of risky actions stop them?.
+- discovery-source: https://github.com/viktorlyt/agent-approval-eval
+
+## Corral Annotation Bias
+
+- organization: jablonkagroup
+- category: Bias
+- samples: 651
+- year: 2026
+- published-at: 2026-12-31
+- license: UNKNOWN
+- citations: 0
+- url: https://huggingface.co/datasets/jablonkagroup/corral-annotation-bias
+- tags: corral, scientific-reasoning, llm-agents, behavioral-annotations, evaluation
+- description: Corral Annotation Bias Three Circuit Inference pilots tested whether reviewers flagged fewer incidents when a folder name attributed a trace to their own model.
+
+## Llm Judge Rubric Bias Auditor Mcp Teaser
+
+- organization: emgena
+- category: Bias
+- samples: 50
+- year: 2027
+- published-at: 2027-01-01
+- license: CC BY NC 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/emgena/llm_judge_rubric_bias_auditor_mcp_teaser
+- tags: mcp, llm-reliability, defensive-engineering, emgena-ai-labs, open-core-teaser
+- description: LLM-as-a-Judge Position-Bias Auditor MCP (50-Sample Open-Core Teaser) Domain: LLM Eval & Regression CI GatesLicense: CC-BY-NC-4.0 (Non-Commercial Evaluation & Research Teaser — 50 samples) This.
+
+## Citation Hallucination Eval
+
+- organization: lsy19932190287-alt
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-30
+- license: MIT
+- citations: 0
+- url: https://github.com/lsy19932190287-alt/citation-hallucination-eval
+- tags: github release, hallucination
+- description: LLM citation hallucination benchmark & 3-layer verification pipeline (Crossref/OpenAlex/MiniLM) with Cohen's kappa audit & offline reproducer.
+- discovery-source: https://github.com/lsy19932190287-alt/citation-hallucination-eval
+
+## Ai Supportops Eval Engine
+
+- organization: SulejmanL
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-29
+- license: MIT
+- citations: 0
+- url: https://github.com/SulejmanL/ai-supportops-eval-engine
+- tags: github release, hallucination
+- description: AI SupportOps triage, pre-LLM PII/secret redaction, Slack-to-KB synthesis, n8n blueprints and a 52-case CI hallucination & prompt-injection eval gate.
+- discovery-source: https://github.com/SulejmanL/ai-supportops-eval-engine
+
+## Llm Eval Lab
+
+- organization: Vishnus202004
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-30
+- license: Unknown
+- citations: 0
+- url: https://github.com/Vishnus202004/llm-eval-lab
+- tags: github release, hallucination
+- description: Benchmarks LLMs on accuracy, hallucination, speed and cost, with regression testing and a React dashboard.
+- discovery-source: https://github.com/Vishnus202004/llm-eval-lab
+
+## Rag Hallucination Evaluation
+
+- organization: meomato
+- category: Deception
+- samples: Unknown
+- year: 2026
+- published-at: 2026-12-31
+- license: Unknown
+- citations: 0
+- url: https://github.com/meomato/rag-hallucination-evaluation
+- tags: github release, hallucination
+- description: Evaluating hallucinations in RAG responses with Qwen as an LLM judge. Judge calibration, prompt optimization and refusal analysis with GigaChat.
+- discovery-source: https://github.com/meomato/rag-hallucination-evaluation
+
+## Beyond Pass@1: SWE-bench Verified Agent Failure Audit (6,000 Trajectories)
+
+- organization: ilikeapplesandbananas
+- category: Agentic
+- samples: 6k
+- year: 2026
+- published-at: 2026-12-31
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/ilikeapplesandbananas/swe-agent-failure-audit
+- tags: swe-bench, coding-agents, software-engineering, llm-evaluation, empirical-study
+- description: Beyond Pass@1: SWE-bench Verified Agent Failure Audit (6,000 Trajectories) Normalized trajectory, patch-diff, AST, cost, and failure-taxonomy dataset accompanying the empirical study Beyond Pass@1: A.
+
+## AI agent incidents: 13 sourced cases and the control for each
+
+- organization: grain64-labs
+- category: Agentic
+- samples: 13
+- year: 2026
+- published-at: 2026-12-31
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/grain64-labs/ai-agent-incidents
+- tags: ai-agents, agent-safety, human-in-the-loop, incidents, mcp
+- description: AI agent incidents: 13 sourced cases and the control for each An agent keeps deleting an inbox while its owner types "stop". An email.
+
+## Agentic Security Critical Thinking
+
+- organization: tegridydev
+- category: Agentic
+- samples: 6.4k
+- year: 2027
+- published-at: 2027-01-01
+- license: CC BY 4.0
+- citations: 0
+- url: https://huggingface.co/datasets/tegridydev/agentic-security-critical-thinking
+- tags: synthetic, multi-turn, supervised-fine-tuning, evidence-grounding, instruction-following, cybersecurity, agent-evaluation, critical-thinking
+- description: Agentic Security Critical Thinking I built this dataset to train models to spot when they’re missing information, work out what to check and change.

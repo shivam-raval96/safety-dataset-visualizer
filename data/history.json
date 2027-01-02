@@ -1,5 +1,136 @@
 [
   {
+    "date": "2027-01-02",
+    "datasets": [
+      {
+        "name": "MoralTrace",
+        "category": "Values and preferences",
+        "url": "https://huggingface.co/datasets/happy-holiday/MoralTrace",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Extraction Benchmark",
+        "category": "Values and preferences",
+        "url": "https://github.com/OmThakur96246/llm-extraction-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Refusal Fades with Understanding",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/buny0/refusal-fades-results",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "unbottled.ai Refusal Index",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/unbottled-ai/refusal-index",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "GuardBee Prompt-Injection Benchmark (Turkish + English)",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://huggingface.co/datasets/Guardbee/prompt-injection-benchmark-tr-en",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Eval Redteam Platform",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/abbasali123/llm-eval-redteam-platform",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Agent Redteam Eval Integrity Auditor",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/sajidhussainraza/llm-agent-redteam-eval-integrity-auditor",
+        "source": "github.com"
+      },
+      {
+        "name": "Ai Guardrail Eval Gateway",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/sandarusadishan/AI-Guardrail-Eval-Gateway",
+        "source": "github.com"
+      },
+      {
+        "name": "Quran Rag Evals",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/RawiaAhmed/quran-rag-evals",
+        "source": "github.com"
+      },
+      {
+        "name": "Prompt Injection Benchmark",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/MusaEren7000/prompt-injection-benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Ransomware Ipi Benchmark",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/diyatiwari2208/Ransomware-IPI-Benchmark",
+        "source": "github.com"
+      },
+      {
+        "name": "Agent Approval Eval",
+        "category": "Jailbreak / red-teaming",
+        "url": "https://github.com/viktorlyt/agent-approval-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Corral Annotation Bias",
+        "category": "Bias",
+        "url": "https://huggingface.co/datasets/jablonkagroup/corral-annotation-bias",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Llm Judge Rubric Bias Auditor Mcp Teaser",
+        "category": "Bias",
+        "url": "https://huggingface.co/datasets/emgena/llm_judge_rubric_bias_auditor_mcp_teaser",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Citation Hallucination Eval",
+        "category": "Deception",
+        "url": "https://github.com/lsy19932190287-alt/citation-hallucination-eval",
+        "source": "github.com"
+      },
+      {
+        "name": "Ai Supportops Eval Engine",
+        "category": "Deception",
+        "url": "https://github.com/SulejmanL/ai-supportops-eval-engine",
+        "source": "github.com"
+      },
+      {
+        "name": "Llm Eval Lab",
+        "category": "Deception",
+        "url": "https://github.com/Vishnus202004/llm-eval-lab",
+        "source": "github.com"
+      },
+      {
+        "name": "Rag Hallucination Evaluation",
+        "category": "Deception",
+        "url": "https://github.com/meomato/rag-hallucination-evaluation",
+        "source": "github.com"
+      },
+      {
+        "name": "Beyond Pass@1: SWE-bench Verified Agent Failure Audit (6,000 Trajectories)",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/ilikeapplesandbananas/swe-agent-failure-audit",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "AI agent incidents: 13 sourced cases and the control for each",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/grain64-labs/ai-agent-incidents",
+        "source": "huggingface.co"
+      },
+      {
+        "name": "Agentic Security Critical Thinking",
+        "category": "Agentic",
+        "url": "https://huggingface.co/datasets/tegridydev/agentic-security-critical-thinking",
+        "source": "huggingface.co"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "datasets": [
       {
